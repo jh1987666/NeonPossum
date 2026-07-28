@@ -1,8 +1,5 @@
-# Godot cache
+_cap/
+*.tmp
 .godot/
-
-# Large video files
-assets/sprites/Videos/
-*.mp4
-*.mov
-*.avi
+builds/
+*.apk
