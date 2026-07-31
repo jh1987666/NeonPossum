@@ -1,0 +1,22 @@
+_cap/
+*.tmp
+.godot/
+builds/
+*.apk
+
+# capture artifacts (CLAUDE.md: delete png+import after captures)
+cap_*.png
+cap_*.wav
+cap_*.import
+zoom_*.png
+zoom_*.import
+arc_ball*.import
+
+# stray git internals swept in by a GitHub web upload (7/xx) — not repo content
+/HEAD
+/config
+/index
+/index.lock
+/COMMIT_EDITMSG
+/description
+*.idsig
