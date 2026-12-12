@@ -1,0 +1,32 @@
+_cap/
+*.tmp
+.godot/
+builds/
+*.apk
+
+# capture artifacts (CLAUDE.md: delete png+import after captures)
+cap_*.png
+cap_*.wav
+cap_*.import
+zoom_*.png
+zoom_*.import
+arc_ball*.import
+
+# stray git internals swept in by a GitHub web upload (7/xx) — not repo content
+/HEAD
+/config
+/index
+/index.lock
+/COMMIT_EDITMSG
+/description
+*.idsig
+
+# --- 2026-12-11 merge (John-approved) ---
+# Reference-only material, not game content. Godot also skips inspo/ via inspo/.gdignore.
+# The 37.7k extracted inspo frames are archived in "NeonPossum (restored)/inspo", not here.
+inspo/
+# Raw/reference videos (GitHub hard cap is 100 MB per file). Game video is .ogv and stays tracked.
+*.mp4
+# Python caches
+__pycache__/
+*.pyc

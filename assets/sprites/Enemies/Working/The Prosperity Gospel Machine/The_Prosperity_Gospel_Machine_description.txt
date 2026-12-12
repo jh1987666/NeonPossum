@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Prosperity Gospel Machine
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A grotesquely wealthy televangelist cyborg whose body is 60% gold plating, 40% desperation. He is broadcasting live right now. The donation counter in his chest is still climbing. • Cycle 1 Ranged: Fires a "SEED MONEY" beam that turns gems in the target lane temporarily toxic — touching them reverses their value. • Punch: Swings a massive solid-gold shepherd's crook walking stick across the track. • Salvo: Launches tracking tithes-due invoices; yellow donation thermometer icons spin on his broadcast-chest display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A grotesquely wealthy televangelist cyborg whose body is 60% gold plating, 40% desperation. He is broadcasting live right now. The donation counter in his chest is still climbing
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Prosperity Gospel Machine -- A grotesquely wealthy televangelist cyborg whose body is 60% gold plating, 40% desperation. He is broadcasting live right now. The donation counter in his chest is still climbing. FULL BODY visible head to toe including feet at all times, hovering a few inches above the floor, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

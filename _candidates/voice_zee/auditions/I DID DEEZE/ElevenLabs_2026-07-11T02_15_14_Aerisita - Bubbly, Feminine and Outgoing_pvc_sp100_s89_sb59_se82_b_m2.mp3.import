@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://sov05o223yi6"
+path="res://.godot/imported/ElevenLabs_2026-07-11T02_15_14_Aerisita - Bubbly, Feminine and Outgoing_pvc_sp100_s89_sb59_se82_b_m2.mp3-785a63780adfa49d1aa7c3e392a9705a.mp3str"
+
+[deps]
+
+source_file="res://_candidates/voice_zee/auditions/I DID DEEZE/ElevenLabs_2026-07-11T02_15_14_Aerisita - Bubbly, Feminine and Outgoing_pvc_sp100_s89_sb59_se82_b_m2.mp3"
+dest_files=["res://.godot/imported/ElevenLabs_2026-07-11T02_15_14_Aerisita - Bubbly, Feminine and Outgoing_pvc_sp100_s89_sb59_se82_b_m2.mp3-785a63780adfa49d1aa7c3e392a9705a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

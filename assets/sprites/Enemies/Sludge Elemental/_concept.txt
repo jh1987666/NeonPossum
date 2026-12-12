@@ -1,0 +1,4 @@
+﻿ENEMY: Sludge Elemental
+VIBE: Waste-shape
+ATTACKS: Street-lamp laser / sludge fist / waste blobs
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

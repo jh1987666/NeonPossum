@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Mosh Pit
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Not a single entity. Forty interlocked punk mutants moving as a single organism that has been moshing continuously for eleven years. The organism has developed a rudimentary collective intelligence and a strong preference for occupying exactly the lane you need to be in. • Cycle 1 Ranged: A wave of bodies launches itself bodily toward the runner from across all three lanes simultaneously, then ebbs back. • Punch: A single crowd-surfing body launches at terminal velocity from the back of the mass. • Salvo: The organism ejects tracking stage-diver missiles; yellow horns-up hand icons spin on the central core of the mass.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Not a single entity. Forty interlocked punk mutants moving as a single organism that has been moshing continuously for eleven years. The organism has developed a rudimentary collective intelligence and a strong preference for occupying exactly the lane you need to be in
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Mosh Pit -- Not a single entity. Forty interlocked punk mutants moving as a single organism that has been moshing continuously for eleven years. The organism has developed a rudimentary collective intelligence and a strong preference for occupying exactly the lane you need to be in. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

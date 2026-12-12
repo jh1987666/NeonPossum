@@ -1,0 +1,69 @@
+start_01.mp3  <-  Let's go!
+start_02.mp3  <-  Time to run!
+easter_01.mp3  <-  Time to run (alt take)
+start_03.mp3  <-  On your left!
+combo_01.mp3  <-  Nailed it!
+combo_02.mp3  <-  Come on!
+combo_03.mp3  <-  Keep coming!
+combo_04.mp3  <-  Keep going!
+boss_01.mp3  <-  Oh, hell no!
+boss_02.mp3  <-  Really?
+death_01.mp3  <-  Uh (grunt)
+death_02.mp3  <-  Oh (grunt)
+death_03.mp3  <-  NOT AGAIN!
+revive_01.mp3  <-  One more shot!
+revive_02.mp3  <-  Not done yet!
+revive_03.mp3  <-  I ain't done yet!
+powerup_01.mp3  <-  Yes!
+powerup_hoverbike_01.mp3  <-  Hell yeah, brother! (biker mockery)
+powerup_speed_01.mp3  <-  Raise Hell, Praise Dale! (Earnhardt)
+powerup_magnet_01.mp3  <-  Magnet! Nice! — MAGNET ONLY
+death_04.mp3  <-  I meant to do that. (sarcasm, falls)
+flavor_01.mp3  <-  Tell your dad I said hi.
+gem_01.mp3  <-  More!
+flavor_02.mp3  <-  Who? Me? Couldn't be. (cookie jar)
+powerup_speed_02.mp3  <-  Life in the fast lane. Uh-huh. (Eagles)
+powerup_02.mp3  <-  Oh, piece of candy! (Family Guy — 'almost every other powerup')
+flavor_03.mp3  <-  Look at all those chickens! (Vine)
+death_05.mp3  <-  At least I can sleep when I'm dead.
+flavor_04.mp3  <-  Eyes up here, playboy!
+shop_01.mp3  <-  Buy it! Spend your money! (shop only, occasional)
+powerup_speed_03.mp3  <-  zoom zoom zoom boom boom (shake yer rump)
+combo_05.mp3  <-  Nailed it, and your mom!
+boss_03.mp3  <-  come at you like a spider monkey (Talladega)
+flavor_05.mp3  <-  First of all, he was my third cousin.
+boss_04.mp3  <-  If you ain't first, you're last. (Talladega)
+revive_04.mp3  <-  carrying on an old family tradition (Hank Jr)
+easter_02.mp3  <-  Bawitdaba Zee rap (Kid Rock) — menu idle idea
+flavor_06.mp3  <-  I got a poop. (John likes it. It stays.)
+flavor_07.mp3  <-  Nobody puts baby in that corner!
+boss_05.mp3  <-  You wanna fight?
+easter_03.mp3  <-  infinity knives speech (Froggy Fresh) — menu idle idea
+death_06.mp3  <-  Help me Tom Cruise! Help me Oprah Winfrey! (Talladega)
+boss_06.mp3  <-  You wanna go night night? (Kevin Hart)
+combo_06.mp3  <-  YEET!
+start_04.mp3  <-  Hey y'all, watch this (about to do something stupid)
+boss_win_01.mp3  <-  Pow! Right in the kisser! (win moments)
+flavor_08.mp3  <-  Hi, Daddy!
+gem_02.mp3  <-  I need a dollar!
+gem_03.mp3  <-  I'ma need bout tree fiddy! (Loch Ness)
+boss_win_02.mp3  <-  King Kong ain't got nothin on me! (Malibu's Most Wanted)
+death_07.mp3  <-  See, what had happened was...
+flavor_09.mp3  <-  Who farted?
+flavor_10.mp3  <-  Who farted? Wait, that's your breath.
+combo_07.mp3  <-  Your mama!
+unused_01.mp3  <-  mua take sibling (benched with it — John 7/11)
+unused_02.mp3  <-  mua take (kissy attempt, didn't land — John 7/11)
+powerup_03.mp3  <-  Very nice. (Borat)
+powerup_04.mp3  <-  wa wa wee wa! (Borat)
+boss_taunt_01.mp3  <-  You will never get this! (Borat)
+powerup_05.mp3  <-  Drop 'em out! (Wheeler Walker Jr — works for powerups)
+combo_08.mp3  <-  Swing!
+death_08.mp3  <-  Swing and a miss!
+boss_taunt_02.mp3  <-  SHUT UP!
+boss_taunt_03.mp3  <-  You talk too much.
+boss_taunt_04.mp3  <-  do that thing I like / shut up
+near_miss_01.mp3  <-  Hang on, I don't care.
+near_miss_02.mp3  <-  as if. (Clueless dismissal of a dodge)
+gem_04.mp3  <-  These nuts!
+powerup_speed_04.mp3  <-  Raise Hail Praise Dale (alt take)

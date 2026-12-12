@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Roid Rage Gym Rat
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Absolutely massive human mutant, 80% synthetic muscle, wearing a stringer tank top that has given up trying. He is furious about something that happened at the gym three weeks ago and has not let it go. • Cycle 1 Ranged: Hurls heavy iron weight plates like chakrams down the center lane and both flanking lanes in sequence. • Punch: A single-arm curl motion that generates enough air displacement to push the runner back a lane without direct contact. • Salvo: Rips out and throws the entire cable machine from his back apparatus; yellow protein-shake shaker icons spin inside his transparent synthetic muscle casing.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Absolutely massive human mutant, 80% synthetic muscle, wearing a stringer tank top that has given up trying. He is furious about something that happened at the gym three weeks ago and has not let it go
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Roid Rage Gym Rat -- Absolutely massive human mutant, 80% synthetic muscle, wearing a stringer tank top that has given up trying. He is furious about something that happened at the gym three weeks ago and has not let it go. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

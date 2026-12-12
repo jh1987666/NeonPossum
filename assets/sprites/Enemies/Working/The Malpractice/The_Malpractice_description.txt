@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Malpractice
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+The Black-Market Cyber-Doc's monstrous older brother. Where the Doc operates underground with scraps, this one operated above-ground with full funding and still somehow managed to make everything worse. His body is a walking catastrophic surgical outcome, held together with medical grade staples and optimism. • Cycle 1 Ranged: Fires a burst of tracking scalpel shards from the pressure vents in his destroyed chest cavity. • Punch: Drives his remaining working arm — still holding a running bone saw — directly across the track. • Salvo: Launches tracking self-sealing surgical clamps that latch onto the runner; yellow vital sign flatlines spin on his chest monitor.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+The Black-Market Cyber-Doc's monstrous older brother. Where the Doc operates underground with scraps, this one operated above-ground with full funding and still somehow managed to make everything worse. His body is a walking catastrophic surgical outcome, held together with medical grade staples and optimism
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Malpractice -- The Black-Market Cyber-Doc's monstrous older brother. Where the Doc operates underground with scraps, this one operated above-ground with full funding and still somehow managed to make everything worse. His body is a walking catastrophic surgical outcome, held together with medical grade staples and optimism. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

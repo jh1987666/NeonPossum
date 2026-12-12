@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Ranking Boss (No More Heroes Nod)
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+An aggressively stylish humanoid assassin who has been told they are #11 on a list and is furious about it. They are fighting at full power because the indignity of #11 is unbearable. Their beam katana is mounted in their chest. • Cycle 1 Ranged: The beam katana chest-mount fires a horizontal sweep across all three lanes at mid-height, requiring a well-timed duck. • Punch: A stylized, pose-heavy sword strike that telegraphs obviously but hits devastatingly fast. • Salvo: Launches tracking wrestling move-inspired projectiles; yellow assassin ranking icons spin behind the beam katana chest housing.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+An aggressively stylish humanoid assassin who has been told they are #11 on a list and is furious about it. They are fighting at full power because the indignity of #11 is unbearable. Their beam katana is mounted in their chest
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Ranking Boss (No More Heroes Nod) -- An aggressively stylish humanoid assassin who has been told they are #11 on a list and is furious about it. They are fighting at full power because the indignity of #11 is unbearable. Their beam katana is mounted in their chest. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

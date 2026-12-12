@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Change Order
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Every construction project's inevitable betrayer. A sleek corporate machine that arrives after contracts are signed and explains, very calmly, that the scope has changed and the cost has tripled. It is protected by seventeen legal frameworks simultaneously. • Cycle 1 Ranged: Fires a revised-scope laser that reroutes the track layout slightly, moving hazards from where the telegraph indicated they'd be. • Punch: Drives a contract addendum — a massive iron plaque — directly into the lane. • Salvo: Launches tracking cost-escalation drones; yellow scope-creep percentage icons spin on its amendment-chest display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Every construction project's inevitable betrayer. A sleek corporate machine that arrives after contracts are signed and explains, very calmly, that the scope has changed and the cost has tripled. It is protected by seventeen legal frameworks simultaneously
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Change Order -- Every construction project's inevitable betrayer. A sleek corporate machine that arrives after contracts are signed and explains, very calmly, that the scope has changed and the cost has tripled. It is protected by seventeen legal frameworks simultaneously. FULL BODY visible head to toe including feet at all times, hovering a few inches above the floor, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

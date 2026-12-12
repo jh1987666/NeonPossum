@@ -1,0 +1,5 @@
+﻿CHARACTER: Lodestone
+FACTION: Scrap-Yard & Infrastructure
+PERK: Pulls gems via built-in magnet (lodestone = natural magnet)
+NOTE: renamed from Wire-Stripper (Hero) to de-dupe vs the enemy scavenger.
+VIEW: back-view gameplay; front/side for menu. NEEDS: run/jump/slide/death + pill-bug roll.

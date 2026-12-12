@@ -1,0 +1,13 @@
+﻿CHARACTER: Arcade Token Kid
+FACTION: Defected AIs
+PERK: Leaves ticket trail; drops invincibility stars
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.
+
+
+
+(Escaped AI)
+•	Vibe: A sentient 1980s fighting-game AI inhabiting a cracked, dirty arcade cabinet welded onto heavy tractor tank treads.
+•	The Core & Lasers: The dual coin-insert slots on the cabinet door. The CRT screen flashes red and shoots a pixelated death ray out of the coin slots.
+•	The Punch: A giant, mechanical joystick arm smashes downward onto the pavement.
+•	The Salvo: Spits out floating, 8-bit tracking fireballs while yellow neon tokens spin frantically behind the coin-slot glass.

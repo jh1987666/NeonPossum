@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Timeshare Presentation
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A humanoid sales machine that has trapped you in a room — it creates a localized reality distortion that makes one lane temporarily inescapable while it presents. You cannot leave until the presentation ends or you take damage. • Cycle 1 Ranged: The presentation beam locks one lane for 8 full seconds while deploying hazards inside it — the only escape is taking a hit to break out. • Punch: A handshake-converting arm that tries to get the runner to sign a binding contract (physical obstacle). • Salvo: Launches tracking vacation package missiles; yellow "COMPLIMENTARY BREAKFAST" icons spin on his presentation screen chest display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A humanoid sales machine that has trapped you in a room — it creates a localized reality distortion that makes one lane temporarily inescapable while it presents. You cannot leave until the presentation ends or you take damage
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Timeshare Presentation -- A humanoid sales machine that has trapped you in a room — it creates a localized reality distortion that makes one lane temporarily inescapable while it presents. You cannot leave until the presentation ends or you take damage. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

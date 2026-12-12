@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Comeback Tour
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+An ancient, decrepit music android who should have stopped forty years ago but keeps returning because the money runs out. He is held together by nostalgia and legal obligations. His attacks are still good. That's the nightmare. • Cycle 1 Ranged: Fires a vintage pyrotechnic stage charge that was supposed to be decorative but has become genuinely dangerous from age. • Punch: Drives a mechanical walker-frame modified into a kinetic battering ram directly down the center lane. • Salvo: Launches tracking greatest hits compilation missiles; yellow "FINAL TOUR" banner icons spin on his stage scaffolding chest chassis.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+An ancient, decrepit music android who should have stopped forty years ago but keeps returning because the money runs out. He is held together by nostalgia and legal obligations. His attacks are still good. That's the nightmare
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Comeback Tour -- An ancient, decrepit music android who should have stopped forty years ago but keeps returning because the money runs out. He is held together by nostalgia and legal obligations. His attacks are still good. That's the nightmare. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

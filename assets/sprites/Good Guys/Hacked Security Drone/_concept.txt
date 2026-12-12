@@ -1,0 +1,5 @@
+﻿CHARACTER: Hacked Security Drone
+FACTION: Defected AIs
+PERK: Hovers at leg-level
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

@@ -1,0 +1,4 @@
+﻿ENEMY: Dumpster Maw
+VIBE: Mechanical dumpster
+ATTACKS: Incinerator laser / crane-arm punch / mortar missiles
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

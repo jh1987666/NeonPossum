@@ -1,0 +1,5 @@
+﻿CHARACTER: Sewer Rat Skate-Punk
+FACTION: Feral Urban Wildlife
+PERK: Small hitbox; slides under low beams
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

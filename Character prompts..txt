@@ -1,0 +1,319 @@
+================================================================================
+NEON POSSUM — CHARACTER GENERATION PROMPT PACK
+Built 2026-07-10 by Claude (Fable) for John. Style bar: the APEX boss art.
+================================================================================
+
+HOW TO USE (assembly line):
+ 1. Open the character's REF IMG (path listed) and attach it in Gemini.
+ 2. Paste the TEMPLATE prompt letter listed for them (templates below),
+    filling the [NOTES] slot with that character's identity line.
+ 3. Save the result INTO THE CHARACTER'S FOLDER with the name given.
+    Videos: <name>_run.mp4   Images: <name>_canon.png
+ 4. Tell Claude. Ingestion is automated from there.
+
+GEMINI SAFETY RULES (learned the hard way — bake into every prompt):
+ - Open with "family-friendly stylized 3D mobile game" (say it even though
+   the game is teen-flavored; it's about the filter, not the game).
+ - Never describe bodies. Describe ARMOR, OUTFITS, HAIR, GEAR only.
+ - Beachwear WILL get flagged. Deviation approved by John: swap swimwear for
+   "sporty cyberpunk streetwear — cropped jacket, athletic shorts, high-top
+   sneakers" and keep everything else identical. Edgy is fine; skin focus is not.
+ - Plain dark studio background. Static camera. No text, no logos, no scenery.
+ - FULL BODY head to toe INCLUDING FEET at all times (crops = unusable).
+ - If refused anyway: add "toy action-figure style" and resubmit. Works.
+
+--------------------------------------------------------------------------------
+THE FOUR TEMPLATES
+--------------------------------------------------------------------------------
+
+[A] CANON IMAGE (normalize a character from a messy ref):
+  Using the attached image as the exact character reference, generate the SAME
+  character — same face, same hair, same colors, same outfit [NOTES] — as a
+  stylized 3D render for a family-friendly mobile game. Digital Sculpting Look,
+  Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D. FULL BODY head to toe
+  including feet, standing relaxed, seen directly FROM BEHIND, centered on a
+  plain dark gray studio background. High detail, no text, no logos, nothing
+  else in the scene.
+  (Run it a second time with "seen from the FRONT" for the character-select card.)
+
+[B] RUNNER VIDEO (playable characters — this is the money shot):
+  Animate the character in the attached image for a family-friendly stylized 3D
+  mobile game cinematic. Digital Sculpting Look, Modern AI / Game Art Aesthetic,
+  Stylized / Semi-Realistic 3D. Keep the character EXACTLY as shown — same face, hair,
+  outfit [NOTES]. FULL BODY visible head to toe including feet at all times,
+  seen directly FROM BEHIND, centered on a plain dark gray studio background,
+  static camera, no text, no logos, nothing else in the scene. Over 10 seconds:
+  the character runs in place at a steady athletic jog for six seconds, then
+  performs one big jump and lands back into the run, then drops into a low
+  slide for a moment and pops back up to running.
+
+[C] PUNCH-TARGET VIDEO (comedy enemies the player bowls over):
+  Animate the character in the attached image (or from the description below)
+  for a family-friendly stylized 3D mobile game cinematic. Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D. FULL BODY head to
+  toe including feet, seen directly FROM BEHIND, plain dark gray studio
+  background, static camera, no text, no logos. Over 10 seconds: the character
+  walks in place slowly and obliviously [NOTES], then gets comically bowled
+  over as if bumped from behind — cartoon slapstick tumble, Looney-Tunes
+  style, lands sitting down dazed — then gets back up and resumes walking.
+
+[D] BLOCKER VIDEO (menacing enemies the player must dodge):
+  Animate the character in the attached image (or from the description below)
+  for a family-friendly stylized 3D mobile game cinematic. Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D. FULL BODY head to
+  toe including feet, seen from the FRONT (walking toward the camera), plain
+  dark gray studio background, static camera, no text, no logos. Over 10
+  seconds: it marches forward in place with slow menace [NOTES], then does one
+  intimidating threat gesture, then resumes marching.
+
+================================================================================
+SECTION 1 — PLAYABLE ROSTER (13) — TOP PRIORITY
+Each needs: [B] runner video. [A] canon image only if the ref is messy.
+================================================================================
+
+1. ZEE — the star. STATUS: DONE (27-frame run cycle already in game).
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Zee\card_portrait.png
+   Only regenerate if you want a fresh look. Skip otherwise.
+
+2. ZOE — gem-magnet perk. THE HOODIE IS NON-NEGOTIABLE (she knows why).
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Zoe\download (3).png
+   Template [B]. NOTES: "— she always wears her oversized hoodie with the hood
+   up; keep the hoodie on for the entire video."
+
+3. LUMEN — John's favorite.
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Lumen\1782277380463.png
+   Template [B]. NOTES: "" (ref carries the look).
+
+4. NOVA
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Nova\download (4).png
+   Template [B]. NOTES: "".
+
+5. RIX (boy)
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Rix\download (5).png
+   Template [B]. NOTES: "".
+
+6. KANE (male)
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Kane\download.png
+   Template [B]. NOTES: "".
+
+7. ECHO
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Echo\download (3).png
+   Template [B]. NOTES: "".
+
+8. VIBE — already has a 4-frame run + your new rear-view sheet.
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Vibe\1783110380895.png
+   Template [B] if you want her upgraded to a Zee-quality cycle; otherwise
+   she's playable today. NOTES: "— if her outfit gets flagged, swap to sporty
+   cyberpunk streetwear per the safety rules."
+
+9. PIXEL
+   Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Pixel\b8cc4afc-ac6a-4332-83d5-6614f67bcfbc.png
+   Template [B]. NOTES: "".
+
+10. JINX
+    Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Jinx\download (4).png
+    Template [B]. NOTES: "".
+
+11. SABLE
+    Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Sable\download.png
+    Template [B]. NOTES: "".
+
+12. CIRA
+    Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Cira\download.png
+    Template [B]. NOTES: "".
+
+13. DR HOODIE (The Better Half) — Inner Circle medic/healer.
+    Ref: F:\J Hayes\AI\NeonPossum\assets\sprites\Good Guys\Dr Hoodie (The Better Half)\1782615172720.png
+    Template [B]. NOTES: "— she wears her hoodie under a doctor's coat; keep
+    both on for the entire video."
+
+NOTE ON REF PATHS: I picked the biggest non-frame image in each folder. If I
+grabbed a bad one, swap the path — any clear full-body shot works.
+
+DEATH-GAG ART (all playables, optional, one per char): the face-on-glass and
+backed-into-glass splat prompts already live in
+tools\sprite_pipeline\CHARACTER_MAKING.md §5b/5c — use those verbatim, they
+are pre-tuned to dodge the filter.
+
+================================================================================
+SECTION 2 — SECOND-STRING GOOD GUYS (have one ref each, future roster)
+Template [B] with their ref when you get to them. LOW priority.
+================================================================================
+  ASH    — Good Guys\Ash\download (89).jpeg
+  BYTE   — Good Guys\Byte\download (94).jpeg
+  IRIS   — Good Guys\Iris\download (75).jpeg
+  LUNA   — Good Guys\Luna\download (86).jpeg
+  ONYX   — Good Guys\Onyx\download (76).jpeg
+  RAVEN  — Good Guys\Raven\download (77).jpeg
+  VEGA   — Good Guys\Vega\download - 2026-06-24T012118.291.jpeg
+  WREN   — Good Guys\Wren\download (90).jpeg
+  ZARA   — Good Guys\Zara\download (93).jpeg
+  ARCADE TOKEN KID — Good Guys\Arcade Token Kid\token kid.jpg
+  PIRATE POSSUM    — Good Guys\pirate possum\1759425902330.jpg
+  EMBER — folder contains a copy of VIBE's sheet (misfile?). Needs a real ref
+          or a fresh [A]-style design before she can exist.
+
+================================================================================
+SECTION 3 — GOOD-GUY CONCEPT BACKLOG (empty folders, need an image first)
+One-line seeds — expand any into Template [A] language when inspired.
+All: "stylized 3D render, family-friendly mobile game character, Digital
+Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D,
+full body head to toe, plain dark background" + the seed. LOWEST priority.
+================================================================================
+  Alley-Cat Siren — cyborg alley-cat busker girl, glowing guitar, torn jacket
+  Buggy Builder — grease-stained goblin mechanic kid, wrench bigger than her
+  Cable-Management Troll — tiny troll wrapped in glowing cables he "organized"
+  Carrier Pigeon Rebel — courier girl with cyber-pigeon wings backpack
+  Claude — friendly copper-orange robot assistant, glowing spiral eye  (ahem.)
+  Cryptologic Analyst — hoodie kid drowning in floating holo-code
+  Cyber-Opossum Cadet — possum kid in an oversized academy uniform
+  Dish Pit Berserker — wild-eyed dishwasher kid, spatula warpaint, pot-lid shield
+  Exhaust-Hood Phantom — soot-black ghost-girl who lives in the kitchen vents
+  Gemma — sleek silver android girl with a gem-shaped core
+  Junkyard Badger — armored badger in scrap-metal plate
+  Lodestone — magnet-powered heavy kid, floating bolts orbit him
+  Motor-Pool Grease-Monkey — chimp mechanic in coveralls, jet-wrench
+  Pothole Surfer — skater kid who surfs road potholes like waves
+  Sewer Rat Skate-Punk — rat kid, mohawk, board made of a STOP sign
+  Short-Circuited Strobe — glitchy neon dancer, one arm flickers
+  Stew — a very calm capybara in a beanie. that's it. that's Stew.
+  Supply Sergeant — no-nonsense quartermaster goblin, clipboard, snack ammo belt
+  The Boombox Nomad — wanderer with a shoulder boombox that IS his voice
+  The Dishwasher Automaton — boxy retro robot, steam vents, plate-throwing arms
+  The Hazmat Scavenger — small figure in an oversized yellow hazmat suit
+  The Pothole Inspector — bureaucrat bot with a measuring laser and zero chill
+  The Rogue Line Cook — bandana cook with dual spatulas, flame tattoos
+  The Roller-Derby Rebel — derby girl, neon skates, shoulder pads
+  The Serbian — trench coat, sunglasses, never explained  (as it should be)
+  The Soda-Jerk Mutant — three-armed soda jockey, root-beer-float energy
+  Trash-Bag Raccoon — raccoon knight in trash-bag cape, lid shield
+  Wraith — translucent hooded runner, feet never quite touch the ground
+  9 9 9 Unnamed — (mystery folder — John, what is this?)
+
+================================================================================
+SECTION 4 — BOSSES — STATUS: 4 OF 5 FULLY ANIMATED FROM YOUR VIDEOS. DONE.
+================================================================================
+  THE COMMISSIONER — animated from your 4x4 sheet, but SOFT (256px source).
+    When generations refill, run this for the full-quality upgrade:
+    "A stylized 3D animated cinematic of a boss character for a family-friendly
+    mobile video game, Digital Sculpting Look, Modern AI / Game Art Aesthetic,
+    Stylized / Semi-Realistic 3D: a female android fully armored in glossy white robot
+    plating with glowing pink gear mechanisms in the chest and torso, long
+    straight black hair, blue eyes. FULL BODY visible head to toe including
+    feet at all times, standing centered on a plain dark studio background.
+    Static camera, no text, no logos, nothing else in the scene. Over 10
+    seconds: she stands with calm menace breathing slowly, then the pink gears
+    in her chest spin up and glow brighter, then she fires two bright pink
+    energy beams forward from the chest gears, then powers back down."
+    Drop in: assets\sprites\Enemies\Sentinel Prime\
+  TRANSIT WARDEN — DONE (your robo-cop video).
+  THE RAT QUEEN  — DONE (your empress video). More ComfyUI shots welcome
+                   whenever — current look is already strong.
+  SYNAPSIS       — DONE (your hologram video).
+  APEX           — DONE (the twins). CANON. Locked. Chef's kiss.
+
+================================================================================
+SECTION 5 — TRACK ENEMIES (from the PRD) — NEEDED FOR v1.0 (Zones 1-2)
+No refs exist: paste the IMG prompt first, approve the look, then feed that
+image to the VIDEO template listed. Save video into the named folder under
+assets\sprites\Enemies\ (create the folder if it's missing).
+================================================================================
+
+PUNCH TARGETS (Template [C] for video) — comedy, they never hurt the player:
+
+  GOBLIN KID (Zone 1) -> folder "Goblin Kid"
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a small goblin
+  kid on a beat-up skateboard, green skin, big ears, backwards cap, baggy
+  streetwear. FULL BODY head to toe seen from behind, plain dark gray studio
+  background, no text, no logos."
+  [C] NOTES: "— he wobbles on his skateboard as he moves"
+
+  TRASH PANDA (Zone 1) -> folder "Raccoon Rival" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a chubby raccoon
+  in a gray hoodie clutching an armful of stolen shiny trinkets, guilty
+  expression. FULL BODY head to toe seen from behind, plain dark gray studio
+  background, no text, no logos."
+  [C] NOTES: "— he waddles and keeps dropping and catching his loot"
+
+  COURIER BOT (Zone 1) -> folder "Delivery Drone" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a small delivery
+  robot with two spindly legs and a package for a torso, one big camera eye,
+  courier stickers. FULL BODY head to toe seen from behind, plain dark gray
+  studio background, no text, no logos."
+  [C] NOTES: "— it zigzags nervously as it walks"
+
+  GLITCH GHOST (Zone 1) -> folder "Glitched Hologram" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a translucent
+  flickering hologram of a goblin, digital glitch slices through its body,
+  scan lines. FULL BODY head to toe seen from behind, plain dark gray studio
+  background, no text, no logos."
+  [C] NOTES: "— it flickers in and out of visibility as it walks"
+
+  TAG ARTIST (Zone 1) -> folder "Neon Spray Painter" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a teen goblin
+  street artist with a respirator mask pulled down, holding a glowing spray
+  can, paint-splattered jacket. FULL BODY head to toe seen from behind, plain
+  dark gray studio background, no text, no logos."
+  [C] NOTES: "— he stops mid-walk to spray an invisible wall, absorbed in it"
+
+  COMMUTER (Zone 2) -> new folder "Commuter"
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a tired office
+  goblin in a rumpled suit gripping a giant coffee cup, half asleep standing
+  up, earbuds in. FULL BODY head to toe seen from behind, plain dark gray
+  studio background, no text, no logos."
+  [C] NOTES: "— he sways sleepily and sips coffee while shuffling"
+
+BLOCKERS (Template [D] for video) — these end runs, they should read scary:
+
+  STREET ENFORCER (Zone 1) -> folder "Riot Enforcer" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: an armored
+  police robot with a riot baton, heavy shoulders, single red eye visor,
+  scuffed white-and-black plating. FULL BODY head to toe seen from the FRONT,
+  plain dark gray studio background, no text, no logos."
+  [D] NOTES: "— it slaps the baton into its palm as the threat gesture"
+
+  CYBER DOG (Zone 1) -> folder "Cyber Pit Bull" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a low sleek
+  robotic guard dog, chrome and matte black, glowing eyes, coiled to lunge.
+  FULL BODY nose to tail seen from the FRONT, plain dark gray studio
+  background, no text, no logos."
+  [D] NOTES: "— it snarls silently and paws the ground as the threat gesture"
+
+  NEON DRONE (Zone 1) -> folder "Hacked Security Drone" (exists)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a hovering
+  security drone with four glowing rotors and a searchlight eye, neon accent
+  lights. Seen from the FRONT hovering at head height, plain dark gray studio
+  background, no text, no logos."
+  [D] NOTES: "— it hovers side to side sweeping its searchlight"
+
+  TRANSIT BOT (Zone 2) -> folder "Transit Inspector" (exists, has concept)
+  IMG: "Stylized 3D render for a family-friendly mobile game, Digital Sculpting
+  Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: a boxy transit
+  authority robot in a conductor's cap, ticket-punch hand, rolling on a single
+  wheel, warning stripes. FULL BODY seen from the FRONT, plain dark gray
+  studio background, no text, no logos."
+  [D] NOTES: "— it holds out its ticket-punch hand demanding a fare"
+
+ZONE 3-5 ENEMY BACKLOG (post-launch, from the PRD — prompts on request):
+  Slime Crawler, Pipe Worker, Rat Swarm (Z3) / Security Guard, Cleaning Bot,
+  Drone Dive (Z4) / Maintenance Worker, Gargoyle Bot (Z5) / Rat King (Z3
+  2-lane blocker) / Security Turret (Z4 wall-mount).
+  The Enemies\ tree also has ~25 concept folders with _concept.txt files
+  (Bodega Kingpin, Dumpster Maw, Sewer Gator King, Pigeon Lord...) — each
+  already describes its vibe; Template [C] or [D] applies when their time comes.
+
+================================================================================
+END OF PACK. Anything that lands in a folder, tell Claude — ingestion is
+automated (slice -> cutout -> in-game in minutes). Priority order if you're
+short on generations: Section 5 launch enemies > Zoe/Lumen runners > the
+Commissioner upgrade > everything else.
+================================================================================

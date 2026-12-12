@@ -1,0 +1,4 @@
+﻿ENEMY: Bodega Kingpin
+VIBE: Cyber-human
+ATTACKS: Medallion laser / rocket punch / heat-seeking drones
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

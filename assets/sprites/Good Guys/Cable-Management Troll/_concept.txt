@@ -1,0 +1,5 @@
+﻿CHARACTER: Cable-Management Troll
+FACTION: Scrap-Yard & Infrastructure
+PERK: High health (3 hits before death)
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

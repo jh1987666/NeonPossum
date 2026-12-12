@@ -1,0 +1,4 @@
+﻿ENEMY: Transit Inspector
+VIBE: Cyborg in transit uniform
+ATTACKS: Fare-box laser / pneumatic door arm / tracking missiles
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

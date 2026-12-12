@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Grind King (Jet Set Radio Nod)
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A bipedal graffiti gang enforcer on magnetic inline skates, wearing a spray-can bandolier and a helmet covered in his own tag. He patrols the lanes at high speed, grinding along raised obstacles. • Cycle 1 Ranged: Fires a high-pressure paint cannon that coats one lane in a thick tag, making it slippery and obscured for 3 seconds. • Punch: Executes a grinding rail-slide directly across the runner's path on a raised obstacle. • Salvo: Launches tracking paint-bomb canisters; yellow spray-cap icons spin on his can-bandolier chest rack.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A bipedal graffiti gang enforcer on magnetic inline skates, wearing a spray-can bandolier and a helmet covered in his own tag. He patrols the lanes at high speed, grinding along raised obstacles
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Grind King (Jet Set Radio Nod) -- A bipedal graffiti gang enforcer on magnetic inline skates, wearing a spray-can bandolier and a helmet covered in his own tag. He patrols the lanes at high speed, grinding along raised obstacles. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

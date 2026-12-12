@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Last Payphone
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+The final public payphone in the city has been waiting for a call for twenty-two years. Nobody called. It has now decided to find the calls itself. It moves on cracked concrete legs and dials constantly. The dial tone is threatening. • Cycle 1 Ranged: The dial tone becomes a focused sonic attack that tracks the runner's lane and pins them for 1 second. • Punch: The handset — comically large when used as a weapon — swings across the track. • Salvo: Launches tracking ring-signal drones; yellow "PLEASE DEPOSIT 25¢" icons spin on its coin-slot chest mechanism.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+The final public payphone in the city has been waiting for a call for twenty-two years. Nobody called. It has now decided to find the calls itself. It moves on cracked concrete legs and dials constantly. The dial tone is threatening
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Last Payphone -- The final public payphone in the city has been waiting for a call for twenty-two years. Nobody called. It has now decided to find the calls itself. It moves on cracked concrete legs and dials constantly. The dial tone is threatening. FULL BODY visible head to toe including feet at all times, hovering a few inches above the floor, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

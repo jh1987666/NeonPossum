@@ -1,0 +1,4 @@
+﻿ENEMY: Infra Malfunction
+VIBE: Power-line robot
+ATTACKS: Transformer laser / pole sledgehammer / plasma bolts
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

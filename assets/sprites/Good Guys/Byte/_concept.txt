@@ -1,0 +1,5 @@
+﻿CHARACTER: Byte
+FACTION: The Neon Crew (Core Roster goblin-girl)
+PERK: Brief score multiplier after each gem line (placeholder - confirm)
+ORIGIN: was 9 9 9 Unnamed\Character 2 reference art
+VIEW back-view gameplay; front/side for menu. NEEDS run/jump/slide/death + pill-bug roll.

@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Terms of Service Update
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A cold, enormous corporate legal machine that appears to inform you that you agreed to something you didn't read. The new terms include several things that affect the physics of your current run. • Cycle 1 Ranged: Fires a binding acceptance beam that temporarily changes one game rule — gem values flip, jump height reduces, or slide duration halves — for 5 seconds. • Punch: "BY CONTINUING TO RUN YOU ACCEPT" — the punch is legally binding and generates a receipt. • Salvo: Launches tracking arbitration clause drones; yellow updated policy version icons spin on its EULA-chest scrolling display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A cold, enormous corporate legal machine that appears to inform you that you agreed to something you didn't read. The new terms include several things that affect the physics of your current run
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Terms of Service Update -- A cold, enormous corporate legal machine that appears to inform you that you agreed to something you didn't read. The new terms include several things that affect the physics of your current run. FULL BODY visible head to toe including feet at all times, hovering a few inches above the floor, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

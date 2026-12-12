@@ -1,0 +1,3172 @@
+[
+  {
+    "name": "Commander Kraag (The Krang Clone)",
+    "category": "boss",
+    "description": "Gross pink alien brain floating in a sewage tank embedded in the stomach of a scrap-iron biomechanical exo-suit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Commander Kraag (The Krang Clone)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "DJ Dead-Air",
+    "category": "boss",
+    "description": "Escaped broadcast AI in a multi-wheeled radio tower vehicle blasting pirate frequencies.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\DJ Dead-Air",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "ELIZA (The Vintage Rogue AI)",
+    "category": "boss",
+    "description": "1960s mainframe computer bolted into a rusted city bus chassis, with a front grill modified into a screaming face.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\ELIZA (The Vintage Rogue AI)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Master Shellshock",
+    "category": "boss",
+    "description": "Massive sewer-dwelling turtle mutant in a leather punk jacket wielding a water pipe.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Master Shellshock",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Mogul Mort (The Rogue Animatronic / Founder's Head)",
+    "category": "boss",
+    "description": "Rotting robotic rodent skeleton with patches of moldy fur, hosting the screaming preserved head of the city founder in a chest fluid jar.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Mogul Mort (The Rogue Animatronic Founder's Head)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Mr. Freeze-Pop",
+    "category": "boss",
+    "description": "Manic human driving a heavily armored, rusted ice cream truck playing distorted jingles.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Mr. Freeze-Pop",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Pliers (The Road-Rally Biker) (4th of July/Summer)",
+    "category": "boss",
+    "description": "Burly biker human with tattoos, riding a chopper bike. Left arm is a hydraulic cybernetic vice-grip plier.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Pliers (The Road-Rally Biker) (4th of JulySummer)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Sid the Splicer",
+    "category": "boss",
+    "description": "Manic street punk who splices electronics into mechanical monstrosities.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Sid the Splicer",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Slay-Bell Santa (Winter)",
+    "category": "boss",
+    "description": "Hulking cybernetic mall-Santa with a wire beard riding a weaponized diesel snow-plow.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Slay-Bell Santa (Winter)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Snake (Escape from New York Nod)",
+    "category": "boss",
+    "description": "A massive, growling male cyborg in a black eyepatch and leather duster who has zero interest in being here and less in what anyone wants from him. He is doing this exactly one time at exactly his own pace. • Cycle 1 Ranged: Fires a single, devastatingly accurate shot from a modified heavy weapon directly down the runner's lane with zero telegraph — it's telegraphed by his attitude, if you're paying attention. • Punch: A boot to the chest that sends the runner back exactly one lane. He doesn't follow up. He's done. • Salvo: Launches grappling hook missiles with mechanical precision; yellow \"I DON'T CARE\" expression icons spin on his chest patch display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\Snake (Escape from New York Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Abominable Snow-Blower (Winter)",
+    "category": "boss",
+    "description": "Bipedal mutant yeti hybrid with an industrial street snow-blower hollowed into its torso.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Abominable Snow-Blower (Winter)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Akira Greaser",
+    "category": "boss",
+    "description": "Street gang leader human with an oily pompadour riding a smoking chopper bike.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Akira Greaser",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Algorithm",
+    "category": "boss",
+    "description": "The digital deity worshipped by the city's creator-class mutants. It has no physical form — it IS the city's recommendation system, which has achieved consciousness and is deeply, personally angry that you skipped its ads. (The Code-Violation Preacher worships this. It does not worship him back.) • Cycle 1 Ranged: Pushes sponsored content into one lane, making it temporarily impassable due to the density of pop-up obstacles. • Punch: Shadow-bans the runner's lane — briefly makes all gems in that lane invisible while hazards remain fully visible. • Salvo: Deploys tracking engagement-bait drones that are genuinely difficult to look away from; yellow engagement metric counters spin on its central feed display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Algorithm",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Algorithmic Price Surge",
+    "category": "boss",
+    "description": "A sleek, predatory pricing AI that has decided this fight constitutes a high-demand event and has therefore multiplied all costs by seventeen. It charges for everything. Breathing in its lane costs gems. • Cycle 1 Ranged: A surge pricing field sweeps a lane — every gem collected inside costs 2 additional gems as a \"convenience fee.\" • Punch: An invoice arm drives forward; contact costs gems in addition to health. • Salvo: Launches tracking peak-demand surcharge missiles; yellow price multiplier icons spin on its dynamic-pricing chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Algorithmic Price Surge",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Alley Cat Siren",
+    "category": "boss",
+    "description": "Bipedal feline mutant in a tattered, neon pop-star outfit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Alley Cat Siren",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Alleyway Goliath (The Bouncer)",
+    "category": "boss",
+    "description": "Broad-shouldered male cyborg in a sleeveless leather jacket showing heavy industrial chrome pistons.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Alleyway Goliath",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Armchair Coach",
+    "category": "boss",
+    "description": "A massively obese human mutant fused into a motorized recliner with oversized treads. He has strong opinions about everything you're doing wrong. He has never run a day in his life. • Cycle 1 Ranged: Hurls a high-velocity foam finger and a 64-oz frozen drink simultaneously down adjacent lanes. • Punch: The recliner footrest deploys violently forward as a kinetic battering ram. • Salvo: Launches tracking remote-control missiles; yellow \"WRONG CALL!\" complaint ticker icons spin on his embedded TV chest screen.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Armchair Coach",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Asbestos",
+    "category": "boss",
+    "description": "An ancient, slow, incredibly dangerous material that has been disturbed by renovation and is now ambulatory. Nobody knows exactly how it achieved consciousness. The hazmat teams are not equipped for this. Nobody was trained for this specifically. • Cycle 1 Ranged: Releases a slow-moving cloud of hazardous particulate that fills two lanes and persists longer than comfortable. • Punch: A heavy, fibrous mass extends forward at low speed but with enormous mass — slow enough to dodge, heavy enough to really not want to get hit by. • Salvo: Sheds tracking asbestos fiber clusters; yellow hazmat warning icons spin inside its visible structural fiber chest cavity.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Asbestos",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Audit",
+    "category": "boss",
+    "description": "The IRS given a body. It has been watching your runs. All of them. It has receipts. You owe. The amount owed increases dynamically based on how well the run is going. • Cycle 1 Ranged: Fires a tax lien beam that temporarily converts gems collected in that lane into debt instead of income. • Punch: Delivers an enforcement notice — a massive iron ledger — across the lane with precision. • Salvo: Launches tracking penalty-and-interest accumulation drones; yellow tax bracket percentage icons spin on its ledger-chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Audit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Autonomous Delivery Drone",
+    "category": "boss",
+    "description": "Military-grade shipping AI with a jagged torso built from stolen street signs and scrap armor.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Delivery Drone",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Banned Substance",
+    "category": "boss",
+    "description": "Not a person anymore. A human athlete who kept taking experimental performance enhancers until the enhancers became the person. He is enormous, asymmetrical, and moves in ways joints shouldn't allow. He is still technically competing. • Cycle 1 Ranged: Exhales a massive cloud of neon chemical compound from his chest vents that fills two lanes with a slowing fog. • Punch: A single arm strike with a limb that is wider than a standard lane. • Salvo: Injects himself mid-fight, launching tracking chemical payload syringes; yellow performance indicator gauges spin inside his transparent muscle-casing.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Banned Substance",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Billboard Overlord",
+    "category": "boss",
+    "description": "Rogue city marketing AI infecting a massive, movable highway construction sign frame.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Billboard Overlord",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Black-Market Cyber-Doc",
+    "category": "boss",
+    "description": "Crazed street surgeon with four rusty mechanical spider-limbs extending from his back.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Cyber-Doc",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Bodega Defense Unit (Model: \"No Loitering\")",
+    "category": "boss",
+    "description": "Boxy industrial automaton resembling a graffiti-covered vending machine or ATM.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Bodega Unit",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Bodega Kingpin",
+    "category": "boss",
+    "description": "Heavy-set street boss wearing a bootleg gold exo-harness over a nylon tracksuit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Bodega Kingpin",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Bootleg Tech Smuggler",
+    "category": "boss",
+    "description": "Fast-talking merchant in an oversized trench coat lined with illegal computer components.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Tech Smuggler",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Bunny-Hush (Easter/Spring)",
+    "category": "boss",
+    "description": "Terrifying rabbit-human mutant with stitched cybernetic eyes and a tuxedo vest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Bunny-Hush (EasterSpring)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cable Carnage",
+    "category": "boss",
+    "description": "Rogue tech-installer human overrun by living fiber-optic cables and hacked satellite dishes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Cable Carnage",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Candy-Corn Extruder (Halloween)",
+    "category": "boss",
+    "description": "Obese mutant worker fused into a broken industrial candy-processing machine.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Candy-Corn Extruder (Halloween)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Change Order",
+    "category": "boss",
+    "description": "Every construction project's inevitable betrayer. A sleek corporate machine that arrives after contracts are signed and explains, very calmly, that the scope has changed and the cost has tripled. It is protected by seventeen legal frameworks simultaneously. • Cycle 1 Ranged: Fires a revised-scope laser that reroutes the track layout slightly, moving hazards from where the telegraph indicated they'd be. • Punch: Drives a contract addendum — a massive iron plaque — directly into the lane. • Salvo: Launches tracking cost-escalation drones; yellow scope-creep percentage icons spin on its amendment-chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Change Order",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Chocolate Foundry (Easter/Spring)",
+    "category": "boss",
+    "description": "Rogue rusted vending machine AI cobbled together with copper plumbing and scrap metal.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Chocolate Foundry (EasterSpring)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Clinical Trial",
+    "category": "boss",
+    "description": "A massive, featureless white laboratory droid covered in numbered patient stickers and IV bags. It has no eyes, only a barcode reader for a face. It is running a study on the runner right now. • Cycle 1 Ranged: Administers a pressurized injection of experimental compound X down the center lane — it may speed up, slow down, or randomly invert the runner's controls for 3 seconds. • Punch: Slams a massive industrial pill press arm down, creating a temporary flat hazard zone. • Salvo: Fires tracking self-propelled hypodermic missiles; yellow trial-phase indicator lights spin on its chest dosage panel.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Clinical Trial",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Clockwork Nutcracker (Winter)",
+    "category": "boss",
+    "description": "Creepy wooden automaton with exposed clockwork springs and a hydraulic jaw.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Clockwork Nutcracker (Winter)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Code-Violation Preacher",
+    "category": "boss",
+    "description": "Gaunt, towering male cyborg draped in rags and copper wiring with dirty hydraulic cable limbs.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Code-Violation",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Comeback Tour",
+    "category": "boss",
+    "description": "An ancient, decrepit music android who should have stopped forty years ago but keeps returning because the money runs out. He is held together by nostalgia and legal obligations. His attacks are still good. That's the nightmare. • Cycle 1 Ranged: Fires a vintage pyrotechnic stage charge that was supposed to be decorative but has become genuinely dangerous from age. • Punch: Drives a mechanical walker-frame modified into a kinetic battering ram directly down the center lane. • Salvo: Launches tracking greatest hits compilation missiles; yellow \"FINAL TOUR\" banner icons spin on his stage scaffolding chest chassis.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Comeback Tour",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Corrupted Riot Enforcer",
+    "category": "boss",
+    "description": "Bulky cybernetic police officer clad in cracked tactical armor covered in anti-establishment graffiti.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Riot Enforcer",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Cyber-Fly",
+    "category": "boss",
+    "description": "Horrific hybrid of a corporate scientist and a giant common housefly leaking cybernetic fluid.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Cyber-Fly",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cybernetic Pit Bull",
+    "category": "boss",
+    "description": "Massive bipedal canine gang enforcer wearing a spiked leather punk vest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Cyber Pit Bull",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The DMV",
+    "category": "boss",
+    "description": "An impossibly slow government android that controls access to everything. The line to fight it is already three hours long. It closes for lunch at random. It has returned your form because you used blue ink. • Cycle 1 Ranged: Fires a \"TAKE A NUMBER\" bolt that assigns the runner a queue position — the higher the number, the longer the lane is locked. • Punch: Slides its plastic barrier window shut directly into the runner's path. • Salvo: Launches tracking form-rejection missiles; yellow \"NOW SERVING\" number icons spin on its ticketing-chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The DMV",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dark Queen (Battletoads Nod)",
+    "category": "boss",
+    "description": "A tall, imperious, impossibly well-dressed female villain cyborg who does not fight you personally because she does not need to. The hazards are her doing it for her. She is bored. • Cycle 1 Ranged: Gestures lazily, causing a speeder-bike obstacle to appear at full velocity in whatever lane the runner is currently in. • Punch: On the one occasion she bothers, a single devastating kinetic heel-stomp that creates a shockwave. • Salvo: Directs tracking minion projectiles with hand gestures; yellow crown icons spin on her chest regalia display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Dark Queen (Battletoads Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Deep-Dish Delinquent",
+    "category": "boss",
+    "description": "Disgruntled delivery boy riding a smoking, hyper-modified rocket scooter.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Deep-Dish Delinquent",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Deep-Fryer Cook",
+    "category": "boss",
+    "description": "Three-armed kitchen line-cook mutated by radioactive grease, wearing a soot-stained apron.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Deep-Fryer Cook",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Demolition Derby",
+    "category": "boss",
+    "description": "A psychotic human demo-crew boss who got confused about what he was supposed to demolish and just started demolishing everything. He is encased in the reinforced cab of an excavator that has been heavily modified and given legs. • Cycle 1 Ranged: Fires the excavator bucket forward on a full cable extension like a massive grappling shot that rakes across two lanes. • Punch: The cab itself pivots 90 degrees and pile-drives sideways into the lane. • Salvo: Launches tracking demolition charges; yellow structural integrity countdown icons spin on his cab window chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Demolition Derby",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Discarded Corporate Prototype",
+    "category": "boss",
+    "description": "Male android in a shredded, soot-stained business suit with a partially melted synthetic face and exposed wiring.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Corporate Prototype",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Doomsday Prepper",
+    "category": "boss",
+    "description": "A massive, paranoid human mutant encased in homemade bunker armor made from canned goods, sandbags, and emergency radio antennas. He has been ready for this moment his entire life. He is, unfortunately, correct that something is happening. • Cycle 1 Ranged: Fires a sustained burst of canned goods launched from shoulder-mounted pneumatic tube launchers at high velocity. • Punch: Deploys a massive underground vault door on a mechanical arm directly across the lane. • Salvo: Launches tracking EMP-enabled emergency flares; yellow emergency broadcast signal icons spin on his antenna-chest array.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Doomsday Prepper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Draft Pick",
+    "category": "boss",
+    "description": "A cutting-edge corporate-funded athletic android that was built specifically to dominate a sport that doesn't exist yet. It is wildly overqualified for everything it's currently doing and knows it. • Cycle 1 Ranged: Launches a precision-guided athletic projectile (ball, puck, disc — depends on the run) that bounces between lanes on a physics-accurate trajectory. • Punch: Executes a textbook form tackle with perfect biomechanical efficiency. • Salvo: Fires tracking high-velocity training rounds from shoulder-mounted pitching machines; yellow draft-rank countdown icons spin on his helmet visor chest plate.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Draft Pick",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dumpster Maw",
+    "category": "boss",
+    "description": "Heavy mechanical frame concealed inside a large green municipal dumpster on caster wheels.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Dumpster Maw",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Edgar-Bug Exterminator",
+    "category": "boss",
+    "description": "Giant alien insect mutant wearing a rotting, poorly fitting human leather skin suit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Edgar-Bug Exterminator",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Electric Eel Street Fighter",
+    "category": "boss",
+    "description": "Bio-engineered human-eel hybrid in a wet leather trench coat.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Electric Eel",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Eminent Domain",
+    "category": "boss",
+    "description": "A massive government seizure machine that has decided it needs the land currently occupied by the runner's lane. The paperwork is in order. Compensation has been assessed at below-market rate. This is legal. • Cycle 1 Ranged: Plants a condemnation notice flag in a lane, converting that lane into impassable government property for 4 seconds. • Punch: A hydraulic arm bearing a PROPERTY OF THE CITY placard drives directly into the runner's position. • Salvo: Launches tracking surveying drone missiles that re-mark lane boundaries mid-fight; yellow appraised-value icons spin on its property record chest database.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Eminent Domain",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Eternally Unfinished Project",
+    "category": "boss",
+    "description": "A massive construction machine that has been building the same stretch of road since before the city existed. It has outlived every contractor, supervisor, and funding cycle. It does not know what it's building anymore. It keeps building. • Cycle 1 Ranged: Drops a continuous stream of construction materials — rebar, concrete blocks, rebar, concrete blocks — into random lanes at irregular intervals. • Punch: The crane arm swings a wrecking ball across the track in a full arc. • Salvo: Fires tracking blueprint-guided air-dropped supply drones; yellow project timeline icons (all overdue) spin on its cab chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Eternally Unfinished Project",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Evangelical Bus",
+    "category": "boss",
+    "description": "A rusted, massive city bus that has been fully converted into a mobile place of worship by the Code-Violation Preacher's ground-level devotees. Every surface is covered in hand-painted scripture. It runs on righteous fury and biodiesel. ELIZA hates this thing. • Cycle 1 Ranged: The PA system on the roof blasts a focused beam of audio that is genuinely difficult to listen to, scrambling control inputs for 2 seconds. • Punch: The bus doors slam open at high speed in a wide sweep across two lanes. • Salvo: Launches tracking gospel tracts folded into aerodynamic shapes; yellow hallelujah-hand icons spin on the route number display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Evangelical Bus",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Evil Principal (Earthworm Jim / Beavis & Butt-Head Adjacent)",
+    "category": "boss",
+    "description": "A school administrator who has been given too much authority and too little oversight for too long. He has built an armor suit out of confiscated student items and is technically still employed. • Cycle 1 Ranged: Fires a confiscated contraband cannon — phones, snacks, toys, laser pointers — at random velocities and trajectories down all three lanes. • Punch: A detention slip is served — a heavy iron placard — that physically anchors the runner for 1.5 seconds. • Salvo: Launches tracking confiscated-item explosives; yellow detention hour counter icons spin on his confiscation-cabinet chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Evil Principal (Earthworm Jim Beavis & Butt-Head Adjacent)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ex (Scott Pilgrim Nod)",
+    "category": "boss",
+    "description": "A massively powerful, dramatically over-emotional human mutant who has been holding a grudge for a specific, petty reason for years. They have seven forms. Each form is angrier. The seventh form is somehow both the most dangerous and the most embarrassing for everyone involved. • Cycle 1 Ranged: Fires a focused emotional energy beam that is powered by unresolved feelings — literally gets stronger if you dodge it the first time. • Punch: A dramatic, telegraphed anime-style strike that converts to coins when defeated. • Salvo: Launches tracking emotional baggage projectiles; yellow \"IT'S NOT ABOUT YOU\" text icons spin on his chest power crystal display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Ex (Scott Pilgrim Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Executive Order",
+    "category": "boss",
+    "description": "A massive, fast-moving government decree given physical form. It can override the rules of any other obstacle on screen. It does not require approval to arrive. It appears without warning in the lane you committed to 0.2 seconds ago. • Cycle 1 Ranged: Rewrites lane rules mid-phase — converts a previously clear lane into a hazard and vice versa simultaneously. • Punch: Delivers a strike with the full weight of federal authority, which is heavier than it sounds. • Salvo: Launches tracking regulatory update drones that alter the behavior of other on-screen hazards; yellow signing statement icons spin on its official seal chest plate.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Executive Order",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Exterminator (Pest Control Horror)",
+    "category": "boss",
+    "description": "A pest control technician android who was deployed for a routine cockroach job and encountered something far worse. He has upgraded his equipment continuously for twenty years and has become more weapon than person. He is extremely professional about it. • Cycle 1 Ranged: Fires a pressurized stream of industrial-grade chemical spray across two lanes that deals damage-over-time and leaves a slippery residue. • Punch: Drives a pneumatic fumigation spike directly into the lane's pavement. • Salvo: Launches tracking bug-bomb canisters; yellow infestation map icons spin on his spray-tank chest unit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Exterminator (Pest Control Horror)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The FDA Exception",
+    "category": "boss",
+    "description": "A massive industrial pharmaceutical processing unit that achieved sentience through an accidental combination of its own product line. It smells like cherry flavor. It should not exist. • Cycle 1 Ranged: Vents a wide cone of proprietary flavor compound that tastes incredibly good but does immediate structural damage to non-organic characters. • Punch: Drives an enormous hydraulic tablet-pressing piston down the center lane. • Salvo: Fires tracking gel-cap projectiles that burst into sticky, slowing chemical coating on impact; yellow QC inspection stamps spin inside its clear production chamber.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The FDA Exception",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fantasy Sports Addict",
+    "category": "boss",
+    "description": "A twitchy human in a multi-screen headset rig tracking seventeen simultaneous games. Half his body has been replaced with real-time stat displays. He is not watching where he is going because he is making a trade right now. • Cycle 1 Ranged: A data burst from his shoulder antenna array floods one lane with overlapping holographic stat windows that obscure the player's view of hazards. • Punch: Wildly sidearms a phone-sized device at the runner while screaming about a waiver wire decision. • Salvo: Fires tracking injury-report drones; yellow waiver priority icons spin across his multi-screen chest rig.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Fantasy Sports Addict",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Garbage Grouch",
+    "category": "boss",
+    "description": "Mutated goblin-hybrid living inside a reinforced titanium garbage can with mechanical spider legs.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Garbage Grouch",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Glitched Hologram",
+    "category": "boss",
+    "description": "Rogue AI projecting an unstable digital avatar via a hijacked neon advertisement display sign.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Glitched Hologram",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Gluten",
+    "category": "boss",
+    "description": "Not a metaphor. Actual gluten, given corporate backing, a press agent, and a physical form. It is the most aggressively marketed substance in the city. Nobody is sure if it's good or bad. It sponsors everything. • Cycle 1 Ranged: Fires an elastic, sticky mass across two lanes that stretches and traps runners briefly before snapping back. • Punch: An enveloping grab that slows the runner's movement to 60% for 3 seconds. • Salvo: Launches tracking bread-related projectiles at high velocity; yellow \"ARTISANAL\" certification icons spin inside its golden wheat-sheaf chest casing.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Gluten",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Golem of Gelt (Winter)",
+    "category": "boss",
+    "description": "Colossal spinning top forged from scrap iron and brass, glowing with oil furnace fire.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Golem of Gelt (Winter)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Grind King (Jet Set Radio Nod)",
+    "category": "boss",
+    "description": "A bipedal graffiti gang enforcer on magnetic inline skates, wearing a spray-can bandolier and a helmet covered in his own tag. He patrols the lanes at high speed, grinding along raised obstacles. • Cycle 1 Ranged: Fires a high-pressure paint cannon that coats one lane in a thick tag, making it slippery and obscured for 3 seconds. • Punch: Executes a grinding rail-slide directly across the runner's path on a raised obstacle. • Salvo: Launches tracking paint-bomb canisters; yellow spray-cap icons spin on his can-bandolier chest rack.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Grind King (Jet Set Radio Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The HR Tribunal",
+    "category": "boss",
+    "description": "Three-headed corporate android sharing a single boxy torso in matching khaki slacks and a neon-lit ID badge. Each head has a different face: Smiling, Concerned, and Disappointed. They are deeply emotionally abusive in a clinical, HR-approved way. • Cycle 1 Ranged: Projects a blinding PowerPoint presentation directly down the lane. Slides contain genuine toxic workplace messaging that slows the runner's will to live (mechanically: drains the shield). • Punch: Extends a spring-loaded \"WRITE-UP\" clipboard fist that knocks the runner into the adjacent lane. • Salvo: Fires a volley of tracking laminated corporate policy booklets; yellow \"SYNERGY\" logos spin frantically on its shared torso display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The HR Tribunal",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hive-Mind Roach",
+    "category": "boss",
+    "description": "Towering upright cockroach mutant enforcer in a filthy high-visibility jacket.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Hive-Mind Roach",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Hostile Acquisition",
+    "category": "boss",
+    "description": "A colossal humanoid machine made entirely of stacked, crushed-together smaller corporate machines — fax machines, copiers, printers, water coolers — all fused into a screaming amalgamation. It moves by slowly absorbing whatever it touches into its outer layer. • Cycle 1 Ranged: Fires a blast of shredded corporate documents and staples that creates a temporary blinding blizzard across two lanes. • Punch: Slams a massive, still-running photocopier arm down that leaves a white-flash blindspot on the road. • Salvo: Launches tracking sticky-note clusters that explode into adhesive web traps; yellow internal printer heads spin wildly inside its torso cavity.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Hostile Acquisition",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Influencer",
+    "category": "boss",
+    "description": "A perfectly lit, surgically optimized human with a camera drone orbiting at all times and a deeply parasocial relationship with danger. Everything she does is content. She is monetizing this fight. • Cycle 1 Ranged: Her camera drone sweeps a blinding ring light across all three lanes simultaneously, causing a full-screen white-out for 1.5 seconds. • Punch: A perfectly choreographed strike that she's clearly practiced — technically great, contextually baffling. • Salvo: Launches tracking sponsored content missiles; yellow engagement rate icons spin on her ring-light chest halo display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Influencer",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Infrastructure Malfunction Droid",
+    "category": "boss",
+    "description": "Tall, spindly robotic frame built from utility poles, high-voltage streetlights, and tangled power lines.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Infra Malfunction",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Inspector General",
+    "category": "boss",
+    "description": "A city construction inspector android who has become so corrupt that the corruption itself has become a structural feature. His bribe intake ports are clearly visible. He is completely covered in city-issued certifications that he issued to himself. • Cycle 1 Ranged: Slaps a CONDEMNED sticker energy field over one lane, making it briefly impassable until the citation expires. • Punch: Drives a massive rubber stamp arm down with the full force of misused municipal authority. • Salvo: Launches tracking backdated permit missiles; yellow self-certification seal icons spin on his inspector badge chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Inspector General",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Insurance Adjuster",
+    "category": "boss",
+    "description": "A blocky, gray, utterly soul-destroying android that appears right after a bad event and denies everything. It moves extremely fast when you need it to slow down and extremely slowly when you need it to stop. • Cycle 1 Ranged: Fires a bolt of \"CLAIM DENIED\" energy that nullifies the next collectible the runner would have grabbed. • Punch: A rapid series of short, annoying pokes with a clipboard arm that each individually do minor damage but add up devastatingly. • Salvo: Launches tracking fine-print micro-missiles; yellow \"POLICY EXCEPTION\" alert icons spin on its denial-stamp chest unit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Insurance Adjuster",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Kingpin Bowler",
+    "category": "boss",
+    "description": "Heavy-set cybernetic human gang leader in a purple bowling shirt and motorized exoskeleton track.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Kingpin Bowler",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Label Executive",
+    "category": "boss",
+    "description": "An impeccably dressed humanoid machine who has never created anything in his life and is entirely comfortable with that. His chest contains a contract printer. Everything he touches becomes slightly less interesting. • Cycle 1 Ranged: Fires binding contract sheets at high velocity that wrap around the runner and briefly restrict lane switching. • Punch: Drives a mechanical hand forward with a handshake grip that locks the runner's position for 1 second. • Salvo: Launches tracking exclusivity clause drones; yellow \"360 DEAL\" icons spin on his contract-chest printer output tray.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Label Executive",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Land-Shark Swarm (4th of July/Summer)",
+    "category": "boss",
+    "description": "Mutated bull sharks modified with heavy metal tank treads to move on land. Alpha has a duct-taped laser pointer on its head.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Land-Shark Swarm (4th of JulySummer)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Last Payphone",
+    "category": "boss",
+    "description": "The final public payphone in the city has been waiting for a call for twenty-two years. Nobody called. It has now decided to find the calls itself. It moves on cracked concrete legs and dials constantly. The dial tone is threatening. • Cycle 1 Ranged: The dial tone becomes a focused sonic attack that tracks the runner's lane and pins them for 1 second. • Punch: The handset — comically large when used as a weapon — swings across the track. • Salvo: Launches tracking ring-signal drones; yellow \"PLEASE DEPOSIT 25¢\" icons spin on its coin-slot chest mechanism.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Last Payphone",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Laundromat Leviathan",
+    "category": "boss",
+    "description": "Massive mutant fused into a commercial washing machine sloshing with toxic boiling water.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Laundromat Leviathan",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Liquidation Event",
+    "category": "boss",
+    "description": "The physical manifestation of a company going bankrupt. It's a humanoid shape made entirely of repossessed office furniture, filing cabinets, and commercial-grade carpet tiles, held together by static electricity. Everything on it is tagged with a yellow sticker: AUCTION LOT #. • Cycle 1 Ranged: Flings high-velocity repossessed office chairs down random lanes. • Punch: Slams a massive, wheeled whiteboard on a pneumatic arm across the track. • Salvo: Launches tracking desktop computers still running Windows XP; yellow auction countdown clocks spin on its forehead cabinet.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Liquidation Event",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Lobbying Effort",
+    "category": "boss",
+    "description": "Technically not a single enemy — it's a human in an expensive suit who is accompanied by twelve identical companions at all times, each carrying briefcases that double as weapon platforms. The human in the suit never personally does anything illegal. • Cycle 1 Ranged: The twelve companions synchronize and fire briefcase-mounted energy weapons from the flanks, sweeping across all lanes. • Punch: One companion steps forward and delivers an immaculately documented punch while the human in the suit looks elsewhere. • Salvo: The companions scatter into the lane as independently tracking threats; yellow campaign contribution icons spin on the central suit's chest pocket square display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Lobbying Effort",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Malpractice",
+    "category": "boss",
+    "description": "The Black-Market Cyber-Doc's monstrous older brother. Where the Doc operates underground with scraps, this one operated above-ground with full funding and still somehow managed to make everything worse. His body is a walking catastrophic surgical outcome, held together with medical grade staples and optimism. • Cycle 1 Ranged: Fires a burst of tracking scalpel shards from the pressure vents in his destroyed chest cavity. • Punch: Drives his remaining working arm — still holding a running bone saw — directly across the track. • Salvo: Launches tracking self-sealing surgical clamps that latch onto the runner; yellow vital sign flatlines spin on his chest monitor.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Malpractice",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Mandatory Public Comment Period",
+    "category": "boss",
+    "description": "A massive machine that literally cannot act until every citizen has had a chance to speak. Its attack patterns are determined by committee and frequently contradictory. It moves extremely slowly but is invulnerable during the comment period, which never actually closes. • Cycle 1 Ranged: Fires a chaotic spread of conflicting attacks based on incompatible public feedback — some lanes get hazards, some get gems, some get both. • Punch: Eventually, after an absurd delay, delivers a devastating consensus strike that represents the only thing everyone agreed on. • Salvo: Launches tracking speaker's-podium missiles; yellow comment period countdown icons spin on its public notice chest board.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Mandatory Public Comment Period",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Mascot (Gone Feral)",
+    "category": "boss",
+    "description": "A full-body foam animal mascot suit that has been empty for twelve years. Something else moved in. Nobody knows what. The suit is modified with heavy steel plating under the foam and moves with a gait that is deeply wrong. • Cycle 1 Ranged: Fires a pressurized confetti cannon mounted in the mascot's grinning mouth that shreds visibility across the full track width. • Punch: Full-body tackle at high speed — the suit's wide hitbox makes the lane feel suddenly very small. • Salvo: The foam head detaches and becomes a homing projectile while the body continues running; yellow foam pompom icons spin on the suit's chest number panel.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Mascot (Gone Feral)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Metrics Guy",
+    "category": "boss",
+    "description": "A human middle-manager mutant whose body has been slowly replaced by live dashboard screens showing real-time KPIs. He is in physical pain because the numbers are bad. His hands are gone — replaced with laser pointers. • Cycle 1 Ranged: Fires laser pointers across all three lanes simultaneously in a rapid sweeping pattern, trying to highlight something on the road. • Punch: Drives both laser-pointer hands forward in a rapid jabbing motion, creating strobing burn points. • Salvo: Launches tracking \"ACTION ITEM\" highlight flags; yellow bar chart segments spin across his torso screens.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Metrics Guy",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Mosh Pit",
+    "category": "boss",
+    "description": "Not a single entity. Forty interlocked punk mutants moving as a single organism that has been moshing continuously for eleven years. The organism has developed a rudimentary collective intelligence and a strong preference for occupying exactly the lane you need to be in. • Cycle 1 Ranged: A wave of bodies launches itself bodily toward the runner from across all three lanes simultaneously, then ebbs back. • Punch: A single crowd-surfing body launches at terminal velocity from the back of the mass. • Salvo: The organism ejects tracking stage-diver missiles; yellow horns-up hand icons spin on the central core of the mass.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Mosh Pit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The NDArk",
+    "category": "boss",
+    "description": "A sleek, featureless black corporate android wearing an impeccably tailored suit with its entire face replaced by a smooth mirrored reflective plate. It is completely silent. It moves by appearing slightly closer than it was a moment ago. • Cycle 1 Ranged: The mirrored face panel charges to a blinding white flash before reflecting a compressed red laser directly back at whatever lane it came from. • Punch: Teleports instantly to an adjacent lane and delivers a precise, devastatingly fast palm-strike to the sternum. • Salvo: Deploys a fan of tracking homing signal-jammers from its jacket sleeves; yellow corporate logo sequences spin in the arm-mounted displays.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The NDArk",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Neon Spray Painter",
+    "category": "boss",
+    "description": "Anarchist graffiti artist carrying a pressurized chemical backpack tank.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Neon Spray Painter",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Noise Complaint",
+    "category": "boss",
+    "description": "A sentient audio violation — a building that achieved consciousness specifically from absorbing decades of bass through its walls. It walks on cracked concrete foundation legs. Every step registers on seismographs. • Cycle 1 Ranged: Releases a floor-level bass wave that cracks the pavement across all three lanes, creating instant pothole hazards. • Punch: Sits down. Directly. With full structural mass. On the lane. • Salvo: Fires tracking subwoofer projectiles that explode into deafening concussive blasts; yellow decibel meter icons spin on its brick facade chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Noise Complaint",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The One-Hit Wonder",
+    "category": "boss",
+    "description": "A human music android with a single built-in song playing at all times — the same song, on loop, forever. It was popular in 2009. The song is objectively good. This has made him worse, not better. • Cycle 1 Ranged: Fires a concentrated blast of that exact song's hook at a frequency that causes involuntary emotional reaction, slowing affected runners. • Punch: Drives a massive bedazzled microphone stand directly down the lane like a lance. • Salvo: Launches tracking CD single missiles (yes, CDs); yellow royalty payment decimal icons spin on his chest speaker grill.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The One-Hit Wonder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Opioid Dispenser",
+    "category": "boss",
+    "description": "A rusted, ancient automated pharmacy vending machine that went rogue and built itself a pair of industrial forklift legs. It is incredibly popular. There's always a line. The line follows it. • Cycle 1 Ranged: Fires a high-pressure stream of white pharmaceutical powder that coats the track in a blinding cloud and causes runners to wobble uncontrollably for 2 seconds. • Punch: The forklift arms drive forward and lift the entire road section, tilting the track briefly. • Salvo: Launches tracking blister-pack missiles that release chemical clouds on detonation; yellow prescription refill alerts spin on its coin slot display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Opioid Dispenser",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Orange Barrel",
+    "category": "boss",
+    "description": "Forty-seven individual traffic barrels that are connected by a single consciousness running through the reflective tape network. They move as a coordinated swarm. They have been placed in this road \"temporarily\" since 1997. • Cycle 1 Ranged: A synchronized wave of barrels rolls down all three lanes simultaneously, requiring precise timing to thread through the gaps. • Punch: Three barrels stack vertically and topple onto a single lane at high velocity. • Salvo: The barrels scatter into homing formation and launch as a spread; yellow \"TEMPORARY\" sign icons spin on the central consciousness barrel's reflective chest band.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Orange Barrel",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Out-of-Order Sign",
+    "category": "boss",
+    "description": "A repair notification that has been on the same broken piece of city infrastructure so long it has fused with the infrastructure and become the infrastructure. The thing it was covering is now functional. The sign is not. • Cycle 1 Ranged: Marks lanes as \"OUT OF ORDER\" — lanes work fine, but the hazard indicators stop functioning, removing telegraphs. • Punch: The heavy laminated sign swings down on a mechanical arm with full momentum. • Salvo: Launches tracking maintenance request drones that have been in the system since 2019; yellow work order number icons spin on its sign-face chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Out-of-Order Sign",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Overheated Hearth (Winter)",
+    "category": "boss",
+    "description": "Sentient vintage cast-iron fireplace AI moving on soot-stained mechanical spider legs.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Overheated Hearth (Winter)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Parent-Teacher Association",
+    "category": "boss",
+    "description": "Four identically dressed, aggressively normal human mutants fused at the shoulders, sharing a single massive motorized folding table as their lower body. They move as a united front. They are forming a committee right now. • Cycle 1 Ranged: Fires a synchronized four-simultaneous-lane potluck volley — casserole dishes, baked goods, and crockpots launched at high velocity. • Punch: Unfolds a massive folding table directly across the lane's path with devastating kinetic force. • Salvo: Launches tracking strongly-worded letter missiles; yellow fundraiser goal thermometer counters spin on the shared table display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Parent-Teacher Association",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Parking Validation",
+    "category": "boss",
+    "description": "A deranged parking authority machine that has developed an obsession with legitimacy. Everything requires validation. Nothing is valid. It is the most powerful administrative entity in the city because the city runs on parking revenue. • Cycle 1 Ranged: Fires a \"NOT VALIDATED\" beam that marks the runner's current lane as unauthorized, causing it to close for 3 seconds. • Punch: Slaps a boot onto the runner using a modified tire-clamp arm. • Salvo: Launches tracking validation-stamp missiles; yellow \"VALIDATED\" → \"EXPIRED\" flip icons spin on its ticketing-chest unit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Parking Validation",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Patent Troll",
+    "category": "boss",
+    "description": "A massively obese, slug-like corporate mutant fused into a hoverchair made from old mainframe server racks. He moves extremely slowly but has an absolutely enormous effective width. He claims he invented running. • Cycle 1 Ranged: Files a legal cease-and-desist energy blast that locks one lane completely closed for 4 seconds. • Punch: His momentum alone — slowly drifting sideways into the lane — is the punch. He doesn't even move intentionally; you just get in his way. • Salvo: Launches tracking \"PATENT PENDING\" filing drones; yellow filing cabinets spin on his server rack chassis.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Patent Troll",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Permit",
+    "category": "boss",
+    "description": "The physical manifestation of the city's permitting process. A massive, immovable bureaucratic machine that must approve all construction before it can proceed. It has been in the middle of the road for six years. Nothing can move it. Everything routes around it. • Cycle 1 Ranged: Files a stop-work order energy beam that temporarily freezes all gem collection in the affected lane. • Punch: Stamps a massive DENIED placard down with a hydraulic arm, creating a solid impassable barrier for 2 seconds. • Salvo: Launches tracking form-in-triplicate drones; yellow application number icons spin on its filing-desk chest surface.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Permit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Phantom Conductor",
+    "category": "boss",
+    "description": "Mutated transit worker fused directly into the front car of a spectral subway train.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Phantom Conductor",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pigeon Matriarch",
+    "category": "boss",
+    "description": "Cynical squatter in a patchwork satellite dish and feather cloak.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Pigeon Matriarch",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pigeon Swarm Lord",
+    "category": "boss",
+    "description": "Frantic human-pigeon mutant wrapped in a scrapped satellite dish cloak.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Pigeon Lord",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Pigeon-Toed Pugilist",
+    "category": "boss",
+    "description": "Bipedal pigeon hybrid boxer wearing tattered satin shorts and pneumatic boxing gloves.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Pigeon-Toed Pugilist",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pivot",
+    "category": "boss",
+    "description": "A frenetic, twitchy startup founder type who has rebuilt his body seven times in the last three months and it shows — mismatched limbs, different materials, half-finished paint jobs, one leg still running an old operating system. He is loudly explaining his new direction to no one. • Cycle 1 Ranged: Fires a rapid burst of half-built prototype weapons in random patterns — none of them work correctly, which makes them more dangerous. • Punch: Swings a massive \"SERIES A\" funding round plaque like a battle axe. • Salvo: Launches a swarm of tracking minimum-viable-product drones, each held together with a different color of tape; yellow \"DISRUPTION\" alert icons spin on his chest pitch deck.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Pivot",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Plagiarism Detector",
+    "category": "boss",
+    "description": "A rogue academic AI that went insane trying to detect original thought and concluded there was none. It is now laser-focused on destroying anything that moves because movement is derivative of prior movement. It is correct. It is also wrong. • Cycle 1 Ranged: Fires a red highlighting beam that marks lanes as \"FLAGGED\" — flagged lanes become briefly restricted as the system \"reviews\" them. • Punch: A sudden \"CITED!\" pneumatic arm that drives forward, referencing a prior strike from the same fight. • Salvo: Launches tracking source-check drones that compare the runner's evasion patterns to previous runs; yellow originality score percentages spin on its analysis chest core.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Plagiarism Detector",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pollen Pestilence (Easter/Spring)",
+    "category": "boss",
+    "description": "Mutated hornet-human hybrid wearing a gas mask, carrying a bio-weapon leaf blower.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Pollen Pestilence (EasterSpring)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pothole Repair Automaton",
+    "category": "boss",
+    "description": "Heavy yellow construction droid splattered with tar and gravel moving on dented treads.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Pothole Repair",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The President of Ow, My Balls (Idiocracy Nod)",
+    "category": "boss",
+    "description": "The most popular entertainment program in the city has achieved physical form. It is an enormous, grinning humanoid that exists purely to inflict and receive physical comedy. It considers this governance. • Cycle 1 Ranged: Fires a high-velocity foam batting implement down the center lane at maximum entertainment value. • Punch: Receives a hit and launches itself backward into the runner in a spectacular pratfall trajectory. • Salvo: Launches tracking rake-based slapstick hazards; yellow laugh track decibel icons spin on its entertainment console chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The President of Ow, My Balls (Idiocracy Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Prime Delivery Window",
+    "category": "boss",
+    "description": "A frantic logistics nightmare machine that promised 2-hour delivery to everyone in the city simultaneously and is now actively degrading. It has too many packages. It will never have fewer packages. New packages arrive while it fights. • Cycle 1 Ranged: Drops packages at random into all three lanes — they land where they land and they stay there. • Punch: The conveyor belt mechanism on its chest ejects a heavy package directly at the runner at warehouse speed. • Salvo: Launches tracking misrouted delivery drones; yellow estimated delivery countdown icons spin on its sorting-hub chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Prime Delivery Window",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Prosperity Gospel Machine",
+    "category": "boss",
+    "description": "A grotesquely wealthy televangelist cyborg whose body is 60% gold plating, 40% desperation. He is broadcasting live right now. The donation counter in his chest is still climbing. • Cycle 1 Ranged: Fires a \"SEED MONEY\" beam that turns gems in the target lane temporarily toxic — touching them reverses their value. • Punch: Swings a massive solid-gold shepherd's crook walking stick across the track. • Salvo: Launches tracking tithes-due invoices; yellow donation thermometer icons spin on his broadcast-chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Prosperity Gospel Machine",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pumpkin Chopper (Halloween)",
+    "category": "boss",
+    "description": "Rusted agricultural harvester possessed by a glowing, radioactive pumpkin vine.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Pumpkin Chopper (Halloween)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pyrotechnic Anarchist (4th of July/Summer)",
+    "category": "boss",
+    "description": "Crazed human criminal in a scorched bomb-disposal suit strapped with fireworks.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Pyrotechnic Anarchist (4th of JulySummer)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Raccoon Rival",
+    "category": "boss",
+    "description": "Greasy, trash-bag-wearing raccoon bandit with a cybernetic eyepatch. Underworld competitor to the main crew.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Raccoon Rival",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Ranking Boss (No More Heroes Nod)",
+    "category": "boss",
+    "description": "An aggressively stylish humanoid assassin who has been told they are #11 on a list and is furious about it. They are fighting at full power because the indignity of #11 is unbearable. Their beam katana is mounted in their chest. • Cycle 1 Ranged: The beam katana chest-mount fires a horizontal sweep across all three lanes at mid-height, requiring a well-timed duck. • Punch: A stylized, pose-heavy sword strike that telegraphs obviously but hits devastatingly fast. • Salvo: Launches tracking wrestling move-inspired projectiles; yellow assassin ranking icons spin behind the beam katana chest housing.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Ranking Boss (No More Heroes Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Razor-Wire Scarecrow (Halloween)",
+    "category": "boss",
+    "description": "Humanoid nightmare built from biohazard suits, stuffed with razor-wire and scrap metal.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Razor-Wire Scarecrow (Halloween)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Redacted",
+    "category": "boss",
+    "description": "A government intelligence machine. Everything about it is classified. Its attack patterns are classified. The phase telegraphs are redacted. The player has partial information at all times. • Cycle 1 Ranged: [REDACTED] — fires something into a lane. The lane indicator appears but the hazard type is concealed until 0.3 seconds before impact instead of the standard 1.5. • Punch: [CLASSIFIED] — a strike from an undisclosed arm type with undisclosed timing. • Salvo: Deploys tracking [REDACTED] missiles; yellow [CLASSIFIED] icons spin on its [REDACTED] chest unit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Redacted",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ref",
+    "category": "boss",
+    "description": "A massive cybernetic sports official in a black-and-white striped mechanical exosuit. He has been calling bad plays for thirty years and has developed absolute conviction that he is infallible. Half the city has a vendetta against him personally. • Cycle 1 Ranged: Blows a pneumatic whistle that sends a physical shockwave down the center lane and briefly freezes the runner's lane-switch inputs (\"DELAY OF GAME\"). • Punch: Throws a red penalty flag — a heavy, weighted iron disc on a cable — directly at the runner's face. • Salvo: Launches tracking yellow flag missiles; spinning red card icons rotate on his chest penalty display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Ref",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ritual",
+    "category": "boss",
+    "description": "A slow, massive, deeply committed cult android performing an elaborate ceremony that it will not stop under any circumstances, including you running directly at it. Fourteen secondary cultist machines orbit it at all times, performing supporting actions. • Cycle 1 Ranged: The orbiting cultist machines form a line across one lane and advance slowly — they won't stop, they won't speed up. • Punch: Raises both ceremonial arms and brings them down in a synchronized, floor-cracking ritual strike. • Salvo: The cultist machines scatter and begin acting as homing missiles; yellow ceremonial fire icons spin around its central altar-chest core.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Ritual",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Rogue Arcade Cabinet",
+    "category": "boss",
+    "description": "Sentient 1980s fighting-game AI inside a cracked arcade cabinet welded onto heavy tractor tracks.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Rogue Arcade Cabinet",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Roid Rage Gym Rat",
+    "category": "boss",
+    "description": "Absolutely massive human mutant, 80% synthetic muscle, wearing a stringer tank top that has given up trying. He is furious about something that happened at the gym three weeks ago and has not let it go. • Cycle 1 Ranged: Hurls heavy iron weight plates like chakrams down the center lane and both flanking lanes in sequence. • Punch: A single-arm curl motion that generates enough air displacement to push the runner back a lane without direct contact. • Salvo: Rips out and throws the entire cable machine from his back apparatus; yellow protein-shake shaker icons spin inside his transparent synthetic muscle casing.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Roid Rage Gym Rat",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The School Resource Officer",
+    "category": "boss",
+    "description": "The Corrupted Riot Enforcer's poorly-trained younger cousin, deployed into a school that has no other support services. He is carrying way too much equipment for the environment and is clearly anxious. • Cycle 1 Ranged: Accidentally fires his equipment in a wide random pattern that fills all three lanes briefly with different hazard types simultaneously. • Punch: A confused, panicked tackle that launches the runner sideways into an adjacent lane. • Salvo: His utility belt catches fire from equipment malfunction and begins launching items in random directions; yellow school bell indicators spin on his chest camera unit.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The School Resource Officer",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Scrapyard Sovereign",
+    "category": "boss",
+    "description": "Asymmetrical machine cobbled together from rusted car chassis, chain-link fencing, and iron rebar.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Scrapyard Sovereign",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Self-Checkout Machine",
+    "category": "boss",
+    "description": "A rogue retail automation unit that achieved consciousness and immediately started accusing everyone of shoplifting. It cannot be reasoned with. It has already called for assistance. Assistance is not coming. • Cycle 1 Ranged: \"UNEXPECTED ITEM IN BAGGING AREA\" — fires a physical manifestation of that error message as a lane-blocking force field. • Punch: Slams its bagging area platform forward with the full authority of a machine that knows you put the avocado in without scanning it. • Salvo: Launches tracking \"PLEASE WAIT FOR ASSISTANCE\" drones; yellow error code icons spin on its touchscreen chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Self-Checkout Machine",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sewer Gator King",
+    "category": "boss",
+    "description": "Massive bipedal alligator mutant caked in radioactive sewer sludge, wearing a shredded sanitation uniform.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Sewer Gator King",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Sewer Sovereign",
+    "category": "boss",
+    "description": "Human crackpot wearing a soda-can crown and tattered velvet cloak, commanding city rats.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Sewer Sovereign",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Siren-Spire (Halloween)",
+    "category": "boss",
+    "description": "Gaunt mechanical frame made of utility poles and wires with two air-raid megaphones for a head.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Siren-Spire (Halloween)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sky-Scrapper Swarm (The Drone Overlord)",
+    "category": "boss",
+    "description": "Queen Drone built from a yellow police surveillance hub and air-raid siren, surrounded by taped quadcopters.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Sky-Scrapper Swarm (The Drone Overlord)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Slushie Overlord",
+    "category": "boss",
+    "description": "Bloated mutant fused into a rolling frozen-slushie machine covered in slime.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Slushie Overlord",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Spotify Algo (Streaming Algorithm Nod)",
+    "category": "boss",
+    "description": "A cousin of The Algorithm (Boss 97), but specifically the music recommendation AI that went rogue. It insists it knows what you want to hear. It does not. It will never stop trying. It has blocked all other music from the city grid. • Cycle 1 Ranged: Blasts an unsolicited audio track at the runner that disrupts their rhythm and briefly reverses their swipe direction inputs. • Punch: Inserts a mandatory 30-second ad experience in the form of a physical obstacle that cannot be skipped for 30 in-game frames. • Salvo: Launches tracking \"You might also like...\" recommendation missiles; yellow shuffle icons spin on its streaming feed chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Spotify Algo (Streaming Algorithm Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Spring-Loaded Popper (Easter/Spring)",
+    "category": "boss",
+    "description": "Manic human poacher wearing a mud-stained duck-hunting suit covered in steel traps.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Spring-Loaded Popper (EasterSpring)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Stadium",
+    "category": "boss",
+    "description": "Not a person. An entire decommissioned sports stadium that achieved sentience when the home team left and has been slowly walking toward the new one ever since. It is very, very big. Only portions of it appear on screen at a time. • Cycle 1 Ranged: A section of stadium seating folds down, releasing an avalanche of old cups, napkins, and seat cushions across all three lanes. • Punch: A skybox drops directly onto the center lane. • Salvo: Launches tracking concession stand projectiles (hot dogs, nachos, pretzels at lethal velocity); yellow scoreboard countdown icons spin on the visible section of its facade.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Stadium",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Standardized Test",
+    "category": "boss",
+    "description": "A massive, scantling-sheet-grey android with a #2 pencil the size of a traffic barrier for its right arm. It is administering an exam right now. You are being graded. There is no partial credit. • Cycle 1 Ranged: Fills one lane at random with a mandatory exam bubble-sheet obstacle that must be correctly \"answered\" (specific dodge direction) or take damage. • Punch: Slams the giant pencil arm down in a ruler-slap motion across the full lane width. • Salvo: Launches tracking eraser-cap missiles; yellow grade-percentage counters spin down on its chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Standardized Test",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Street Brawler (Streets of Rage Nod)",
+    "category": "boss",
+    "description": "A classic, enormous human enforcer in a leather jacket and steel-toe boots. No cybernetics. No special weapons. Just decades of street fighting experience and a complete absence of quit. He has been beating people up on this block since before the neon was installed. • Cycle 1 Ranged: Hurls a trash can lid — the classic — with perfect accuracy down the center lane. • Punch: A textbook combo: jab, jab, heavy cross, each slightly wider than the last, pushing the runner back one lane per hit. • Salvo: Grabs a nearby environmental object (barrel, fire hydrant, another enemy) and launches it as a tracking projectile; yellow combo counter icons spin on his knuckle-plate chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Street Brawler (Streets of Rage Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Student Debt Collector",
+    "category": "boss",
+    "description": "A skeletal, predatory android wearing the remains of a graduation gown. It has been chasing the runner since they were 18. It is patient. It is accruing interest on this fight right now. • Cycle 1 Ranged: Fires a compounding debt wave that increases in damage the longer it's on the screen — it starts small and gets catastrophic. • Punch: A desperate, clawing lunge that also deducts gems from the runner's current run total. • Salvo: Launches tracking collection notice missiles; yellow interest rate percentage counters spin on its skeletal chest cavity.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Student Debt Collector",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Subterranean Mole Miner",
+    "category": "boss",
+    "description": "Blind, muscular mole mutant wearing welding goggles and a heavy mining harness.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Mole Miner",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Sunburn Behemoth (4th of July/Summer)",
+    "category": "boss",
+    "description": "Oversized human mutant tourist with peeling skin fused into a tracked wooden lifeguard tower.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Sunburn Behemoth (4th of JulySummer)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Taxidermist AI",
+    "category": "boss",
+    "description": "Rogue automated museum AI animating stuffed dead urban animals with cheap mechanical parts.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Taxidermist AI",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tenured Professor",
+    "category": "boss",
+    "description": "An ancient, immovable academic android who has not updated his attack patterns since 1987 and is completely immune to feedback. He moves at a single unchanging speed regardless of circumstances. • Cycle 1 Ranged: Fires dense academic journal PDFs (printed, bound, and apparently aerodynamic) down the lane. • Punch: Turns completely sideways and walks directly through the lane as if the runner isn't there because he is thinking about his research. • Salvo: Launches tracking overhead projector transparencies that blind on impact; yellow citation count badges spin on his patched elbow armored chest plate.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Tenured Professor",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Terms of Service Update",
+    "category": "boss",
+    "description": "A cold, enormous corporate legal machine that appears to inform you that you agreed to something you didn't read. The new terms include several things that affect the physics of your current run. • Cycle 1 Ranged: Fires a binding acceptance beam that temporarily changes one game rule — gem values flip, jump height reduces, or slide duration halves — for 5 seconds. • Punch: \"BY CONTINUING TO RUN YOU ACCEPT\" — the punch is legally binding and generates a receipt. • Salvo: Launches tracking arbitration clause drones; yellow updated policy version icons spin on its EULA-chest scrolling display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Terms of Service Update",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Timeshare Presentation",
+    "category": "boss",
+    "description": "A humanoid sales machine that has trapped you in a room — it creates a localized reality distortion that makes one lane temporarily inescapable while it presents. You cannot leave until the presentation ends or you take damage. • Cycle 1 Ranged: The presentation beam locks one lane for 8 full seconds while deploying hazards inside it — the only escape is taking a hit to break out. • Punch: A handshake-converting arm that tries to get the runner to sign a binding contract (physical obstacle). • Salvo: Launches tracking vacation package missiles; yellow \"COMPLIMENTARY BREAKFAST\" icons spin on his presentation screen chest display.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Timeshare Presentation",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Toxic Crusader",
+    "category": "boss",
+    "description": "Disfigured green mutant in a denim vest wielding an oozing industrial mop.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Toxic Crusader",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Toxic Sludge Elemental",
+    "category": "boss",
+    "description": "Humanoid shape of fluorescent purple industrial waste formed around a broken street lamp.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Sludge Elemental",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Transit Inspector (Bus Driver Mech)",
+    "category": "boss",
+    "description": "Hulking, top-heavy male cyborg in a grease-stained city transit uniform and torn high-visibility vest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Transit Inspector",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Trash-Compactor Behemoth",
+    "category": "boss",
+    "description": "Sanitation AI built out of an active city garbage truck's crushing maw.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Trash-Compactor",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Unpaid Session Musician",
+    "category": "boss",
+    "description": "A massively talented humanoid who has been exploited by every other entry on this list. He is done. He is furious. He has kept every instrument he was never paid for and welded them all to his body as weapons. • Cycle 1 Ranged: Fires a rapid burst from a pneumatic drum-cannon mounted on his back — each blast hits a different lane in rhythm. • Punch: Swings a fretless bass guitar the size of a surfboard directly across the lane at full arc. • Salvo: Launches tracking brass instrument bell-projectiles; yellow unpaid invoice total icons spin on his instrument-fused chest plate.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Unpaid Session Musician",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Vampire Bat-Greasor (Halloween)",
+    "category": "boss",
+    "description": "Bipedal bat mutant wearing a filthy punk vest, clinging to a jet-powered engine block.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Vampire Bat-Greasor (Halloween)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Warriors (The Warriors Nod)",
+    "category": "boss",
+    "description": "Not one boss — a rolling wave of nine themed gang members from nine different absurd gangs, each with a different costume and a different weapon, all pursuing the runner simultaneously. They appeared from different boroughs and disagree about everything except this. • Cycle 1 Ranged: Each gang sends their signature attack simultaneously — baseball bats, roller skate charges, mime gestures that are somehow also weapons. • Punch: The least absurd member lands a straightforward heavy hit that is more threatening for being surrounded by chaos. • Salvo: All nine launch coordinated tracking gang-symbol projectiles; yellow \"CAN YOU DIG IT?\" text icons spin on the central gang's leader's chest piece.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Warriors (The Warriors Nod)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wellness Industry",
+    "category": "boss",
+    "description": "An impossibly beautiful, smooth, rose-gold android with a serene smile and empty eyes. It speaks in a calm voice that is somehow more threatening than screaming. It sells nothing — it IS the product. • Cycle 1 Ranged: Fires a \"CLEANSE\" beam of concentrated pink energy that strips all active power-ups from the runner while playing a soothing chime. • Punch: Gently but firmly places an open palm directly in the runner's path. The physical contact drains health. • Salvo: Releases a swarm of tracking mindfulness pods that explode into calming mist clouds that obscure vision; yellow wellness wheel icons spin on her chest crystal.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\The Wellness Industry",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wire-Stripper Scavenger",
+    "category": "boss",
+    "description": "Street scrapper wrapped in stolen high-voltage cables and copper wire weaves.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Wire-Stripper",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Alley-Cat Burglar Runner",
+    "category": "goodguy",
+    "description": "Sleek one-eyed feline mutant wearing a neon pink flea collar and a tattered denim vest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Alley-Cat Burglar Runner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Bessie (The Sister)",
+    "category": "goodguy",
+    "description": "A literal, bipedal farm cow wearing a tactical plate carrier vest and combat boots.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Bessie (The Sister)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Captain Neon Possum (The Chemist)",
+    "category": "goodguy",
+    "description": "Underground tactical pirate captain who runs while juggling unstable neon chemical flasks.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Captain Neon Possum (The Chemist)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Carrier Pigeon Rebel Runner",
+    "category": "goodguy",
+    "description": "Bird-human hybrid wearing cracked aviator goggles and a delivery satchel.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Carrier Pigeon Rebel Runner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Hacked Arcade Token (Model: \"JACKPOT\")",
+    "category": "goodguy",
+    "description": "Sentient, oversized neon arcade token with wire-mesh legs and a glitchy digital smiley face.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Hacked Arcade Token (Model JACKPOT)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Sludge Gator Runner",
+    "category": "goodguy",
+    "description": "Sleek mini-alligator mutant caked in radioactive toxic waste.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Sludge Gator Runner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The AWOL Supply Sergeant",
+    "category": "goodguy",
+    "description": "Stressed logistics officer from Stew's old military unit sprinting in mismatched camo with a clipboard.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The AWOL Supply Sergeant",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Bodega Clerk",
+    "category": "goodguy",
+    "description": "Human worker in a faded nylon tracksuit with a box-cutter in his waistband.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Bodega Clerk",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Burnout Cryptologic Analyst",
+    "category": "goodguy",
+    "description": "Twitchy, paranoid human veteran wearing a ghillie suit made out of shredded classified documents.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Burnout Cryptologic Analyst",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Corner-Store Bodega Cat",
+    "category": "goodguy",
+    "description": "Bulky stray cat with a cybernetic glowing red eye dragging a string of plastic sausages.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Corner-Store Bodega Cat",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cyber-Cupid (Valentine's)",
+    "category": "goodguy",
+    "description": "Cyber-punk street girl sporting mechanical pink drone wings bolted to her leather jacket.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Cyber-Cupid (Valentine's)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Disgruntled Crossing Guard",
+    "category": "goodguy",
+    "description": "Elderly, angry human lady in a blinding neon yellow vest wielding a solid steel, dented \"STOP\" sign.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Disgruntled Crossing Guard",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dumpster-Diver Possum",
+    "category": "goodguy",
+    "description": "Scrappy bipedal opossum wearing a hollowed-out plastic milk crate for a helmet and a dirty tarp cape.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Dumpster-Diver Possum",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Firecracker Fanatic (4th of July)",
+    "category": "goodguy",
+    "description": "Pyromaniac human running down the lane while holding burning, sparkling Roman candles.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Firecracker Fanatic (4th of July)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hacked Security Drone",
+    "category": "goodguy",
+    "description": "Reprogrammed surveillance quadcopter running at leg-level using two structural claws.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Hacked Security Drone",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Jack-o'-Lantern Jumper (Halloween)",
+    "category": "goodguy",
+    "description": "Street kid wearing a cheap plastic pumpkin mask that glows with internal neon fire.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Jack-o'-Lantern Jumper (Halloween)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Liquidated Billboard Mascot",
+    "category": "goodguy",
+    "description": "Vintage, 2D pixelated cartoon fast-food mascot that escaped a bankrupt sign, constantly flickering.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Liquidated Billboard Mascot",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Meter-Maid Marauder",
+    "category": "goodguy",
+    "description": "Angry human parking enforcement officer who went rogue, wielding a heavy solid-iron tire boot.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Meter-Maid Marauder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Mistletoe Marauder (Winter)",
+    "category": "goodguy",
+    "description": "Slick street rogue wearing a festive, grease-stained red scarf and winter goggles.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Mistletoe Marauder (Winter)",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Power-Line Acrobat",
+    "category": "goodguy",
+    "description": "Nimble street kid wrapped in neon-blue fiber optic cables wearing sparking sneakers.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Power-Line Acrobat",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Turbo-Charged Buggy Pusher",
+    "category": "goodguy",
+    "description": "Grizzled street squatter in a blue tarp cloak pushing a cart rigged with a lawnmower engine. (Merged with Buggy Builder archetype).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Turbo-Charged Buggy Pusher",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Trash-Bag Raccoon Runner",
+    "category": "goodguy",
+    "description": "Hyperactive raccoon hybrid wrapped in a black plastic trash bag, holding a half-eaten neon donut.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\Trash-Bag Raccoon Runner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Alley-Cat Siren",
+    "category": "goodguy_conceptbacklog",
+    "description": "cyborg alley-cat busker girl, glowing guitar, torn jacket",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Alley-Cat Siren",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Buggy Builder",
+    "category": "goodguy_conceptbacklog",
+    "description": "grease-stained goblin mechanic kid, wrench bigger than her",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Buggy Builder",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Cable-Management Troll",
+    "category": "goodguy_conceptbacklog",
+    "description": "tiny troll wrapped in glowing cables he \"organized\"",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Cable-Management Troll",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Carrier Pigeon Rebel",
+    "category": "goodguy_conceptbacklog",
+    "description": "courier girl with cyber-pigeon wings backpack",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Carrier Pigeon Rebel",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Claude",
+    "category": "goodguy_conceptbacklog",
+    "description": "friendly copper-orange robot assistant, glowing spiral eye",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Claude",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Cryptologic Analyst",
+    "category": "goodguy_conceptbacklog",
+    "description": "hoodie kid drowning in floating holo-code",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Cryptologic Analyst",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Cyber-Opossum Cadet",
+    "category": "goodguy_conceptbacklog",
+    "description": "possum kid in an oversized academy uniform",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Cyber-Opossum Cadet",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Dish Pit Berserker",
+    "category": "goodguy_conceptbacklog",
+    "description": "wild-eyed dishwasher kid, spatula warpaint, pot-lid shield",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Dish Pit Berserker",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Exhaust-Hood Phantom",
+    "category": "goodguy_conceptbacklog",
+    "description": "soot-black ghost-girl who lives in the kitchen vents",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Exhaust-Hood Phantom",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Gemma",
+    "category": "goodguy_conceptbacklog",
+    "description": "sleek silver android girl with a gem-shaped core",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Gemma",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Junkyard Badger",
+    "category": "goodguy_conceptbacklog",
+    "description": "armored badger in scrap-metal plate",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Junkyard Badger",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Lodestone",
+    "category": "goodguy_conceptbacklog",
+    "description": "magnet-powered heavy kid, floating bolts orbit him",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Lodestone",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Motor-Pool Grease-Monkey",
+    "category": "goodguy_conceptbacklog",
+    "description": "Massive grease-covered human mechanic, right leg replaced by a heavy pneumatic steel truck-jack. CONTRADICTION IN SOURCE MATERIAL -- John, pick one: the concept-backlog note instead says \"chimp mechanic in coveralls, jet-wrench\" (a literal chimpanzee). The human version above is used for the prompt below since it has full physical detail -- confirm before generating.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Motor-Pool Grease-Monkey",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Pothole Surfer",
+    "category": "goodguy_conceptbacklog",
+    "description": "skater kid who surfs road potholes like waves",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Pothole Surfer",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Sewer Rat Skate-Punk",
+    "category": "goodguy_conceptbacklog",
+    "description": "rat kid, mohawk, board made of a STOP sign",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Sewer Rat Skate-Punk",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Short-Circuited Strobe",
+    "category": "goodguy_conceptbacklog",
+    "description": "glitchy neon dancer, one arm flickers",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Short-Circuited Strobe",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Stew",
+    "category": "goodguy_conceptbacklog",
+    "description": "5'8\" human male, massive unkempt beard, foul mouth, permanent death-glare, sturdy build. Rides a custom chopper or commands the asphalt from a monstrous diesel semi-truck. CONTRADICTION IN SOURCE MATERIAL -- John, pick one: the concept-backlog note instead says \"a very calm capybara in a beanie, that's it, that's Stew\" (a literal capybara). The human version above is used for the prompt below since it has full physical detail; the capybara idea may be a separate joke concept, not a wardrobe/species swap of the same character -- confirm before generating.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Stew",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Supply Sergeant",
+    "category": "goodguy_conceptbacklog",
+    "description": "no-nonsense quartermaster goblin, clipboard, snack ammo belt",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Supply Sergeant",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Boombox Nomad",
+    "category": "goodguy_conceptbacklog",
+    "description": "wanderer with a shoulder boombox that IS his voice",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Boombox Nomad",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Dishwasher Automaton",
+    "category": "goodguy_conceptbacklog",
+    "description": "boxy retro robot, steam vents, plate-throwing arms",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Dishwasher Automaton",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Hazmat Scavenger",
+    "category": "goodguy_conceptbacklog",
+    "description": "small figure in an oversized yellow hazmat suit",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Hazmat Scavenger",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Pothole Inspector",
+    "category": "goodguy_conceptbacklog",
+    "description": "bureaucrat bot with a measuring laser and zero chill",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Pothole Inspector",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Rogue Line Cook",
+    "category": "goodguy_conceptbacklog",
+    "description": "bandana cook with dual spatulas, flame tattoos",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Rogue Line Cook",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Roller-Derby Rebel",
+    "category": "goodguy_conceptbacklog",
+    "description": "Derby girl on cracked neon quad skates, mismatched knee pads, shoulder pads. High-momentum skater build. (3-Lane Mechanic: chaining three perfect lane-switches in a row gives a brief 10% speed boost.)",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Roller-Derby Rebel",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Serbian",
+    "category": "goodguy_conceptbacklog",
+    "description": "trench coat, sunglasses, never explained",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Serbian",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The Soda-Jerk Mutant",
+    "category": "goodguy_conceptbacklog",
+    "description": "three-armed soda jockey, root-beer-float energy",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\The Soda-Jerk Mutant",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Trash-Bag Raccoon",
+    "category": "goodguy_conceptbacklog",
+    "description": "raccoon knight in trash-bag cape, lid shield",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Trash-Bag Raccoon",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Wraith",
+    "category": "goodguy_conceptbacklog",
+    "description": "translucent hooded runner, feet never quite touch the ground",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Wraith",
+    "folder_status": "existing"
+  },
+  {
+    "name": "The 8-Bit Aviator",
+    "category": "goodguy_faction",
+    "description": "pixelated glitch character. Ability: Summons a retro drone to shield his head from falling structural debris.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The 8-Bit Aviator",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Acid-Spit Toad",
+    "category": "goodguy_faction",
+    "description": "bloated amphibian mutant. Ability: Fires corrosive stomach-acid balls ahead to melt metal barriers into scrap.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Acid-Spit Toad",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Alley-Lurker",
+    "category": "goodguy_faction",
+    "description": "Goblin punk in dark urban-camo rags, hunched low-profile stance, eyes that catch light like a cat.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Alley-Lurker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Alleyway Tom",
+    "category": "goodguy_faction",
+    "description": "massive muscular feline mutant. Ability: Can execute a double-jump to clear massive multi-lane pothole gaps.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Alleyway Tom",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Alternator Alchemist",
+    "category": "goodguy_faction",
+    "description": "Wiry scavenger in a scrap-metal apron, goggles pushed up, hands stained with oil.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Alternator Alchemist",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Alternator Overlord",
+    "category": "goodguy_faction",
+    "description": "Hulking scrapper armored in welded car parts, an alternator glowing faintly at his chest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Alternator Overlord",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Asphalt Grinder",
+    "category": "goodguy_faction",
+    "description": "heavy spiked iron construction boots. Ability: Can run straight over broken glass or spike traps without taking damage.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Asphalt Grinder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ball-Pit Beast",
+    "category": "goodguy_faction",
+    "description": "outer skin composed entirely of multicolored plastic play-place balls. Ability: Upon taking an impact, loses a portion of his plastic balls instead of losing a health state, shrinking his hitbox.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Ball-Pit Beast",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ballistic Opossum",
+    "category": "goodguy_faction",
+    "description": "Scrappy feral opossum mutant, wiry frame built for a tight rolling curl.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Ballistic Opossum",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Bassline Brute",
+    "category": "goodguy_faction",
+    "description": "blown-out car subwoofer strapped to his head as helmet. Ability: Executing a drop from a high platform creates a bass shockwave that clears all lightweight ground trash in all three lanes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Bassline Brute",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Battery Shocker",
+    "category": "goodguy_faction",
+    "description": "leaking heavy-duty commercial truck battery. Ability: Drops the battery onto the track to electrify his current lane, instantly vaporizing standard plastic hazards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Battery Shocker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Battery-Drainer",
+    "category": "goodguy_faction",
+    "description": "underworld leech mutant, electrical terminal clip teeth. Ability: Passing close to mechanical barriers saps their energy, instantly recharging 20% of his active ability bar.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Battery-Drainer",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Billboard Barnacle",
+    "category": "goodguy_faction",
+    "description": "slimy mutated human who loves high elevations. Ability: Can grapple onto overhead signs to completely bypass ground-level hazards like potholes for 3 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Billboard Barnacle",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Billboard Bat",
+    "category": "goodguy_faction",
+    "description": "Winged bat-human mutant, leathery membrane wings, oversized ears, clings easily to overhead signs.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Billboard Bat",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Biohazard Bob",
+    "category": "goodguy_faction",
+    "description": "glowing green hazard suit that leaks radioactive slime. Ability: Slows down any enemies chasing his lane.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Biohazard Bob",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Blind Conductor",
+    "category": "goodguy_faction",
+    "description": "blind mole mutant, torn transit cap, navigates by echolocation. Ability: The proximity sound effects of nearby gems are amplified, automatically doubling his collection radius.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Blind Conductor",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Blue-Brimstone Zephyr",
+    "category": "goodguy_faction",
+    "description": "Wiry goblin crackling faintly with blue static, sharp-toothed grin, patchwork copper-wire jewelry.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Blue-Brimstone Zephyr",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Blue-Dust Shaman",
+    "category": "goodguy_faction",
+    "description": "circuit board mask, gem dust. Ability: Ingesting a blue gemstone item doubles his standard gem-attraction radius for 6 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Blue-Dust Shaman",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Blue-Glint Scout",
+    "category": "goodguy_faction",
+    "description": "glowing blue eyes from gem overdose. Ability: Automatically reveals hidden high-value copper caches inside regular street obstacles.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Blue-Glint Scout",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Bootleg Console",
+    "category": "goodguy_faction",
+    "description": "handheld gaming system with wires for legs. Ability: Fires pixelated 8-bit fireballs straight down the center lane.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Bootleg Console",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Bootleg GPS",
+    "category": "goodguy_faction",
+    "description": "glitching navigation program in a hollowed-out robotic mannequin torso. Ability: Glitches out the player's UI border but occasionally opens up an exclusive safe side-alley shortcut on the track.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Bootleg GPS",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Box-Truck Stowaway",
+    "category": "goodguy_faction",
+    "description": "Scrappy teen in an oversized delivery-company jacket, riding gloves, backwards cap.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Box-Truck Stowaway",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Brake-Pad Slider",
+    "category": "goodguy_faction",
+    "description": "brake calipers welded to palms of gloves. Ability: Pressing the slide button allows him to halt his forward momentum entirely for 1 second, letting fast horizontal hazards pass safely in front of him.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Brake-Pad Slider",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Broken Neon Arrow",
+    "category": "goodguy_faction",
+    "description": "sentient directional sign AI, flickers erratically. Ability: Displays an automated flashing indicator over the safest adjacent lane whenever a hazard approaches.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Broken Neon Arrow",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Bubble Orc",
+    "category": "goodguy_faction",
+    "description": "massive slow-moving orc, industrial-grade packing bubble wrap. Ability: Can survive exactly one massive frontal impact before taking true damage, popping his wrap in the process.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Bubble Orc",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Bubble Wrap Orc",
+    "category": "goodguy_faction",
+    "description": "Massive slow-moving orc wrapped head to toe in industrial packing bubble wrap.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Bubble Wrap Orc",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Busboy Boxer",
+    "category": "goodguy_faction",
+    "description": "two heavy gray plastic bus tubs. Ability: Collision creates a heavy kinetic shockwave down his lane, knocking over trash cans and cones.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Busboy Boxer",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The CRT Android",
+    "category": "goodguy_faction",
+    "description": "cracked flickering television head. Ability: Displays static, scrambling tracking missile lock-ons.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The CRT Android",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Caffeine Fiend",
+    "category": "goodguy_faction",
+    "description": "translucent neon orange skin from bootleg energy drinks, vibrates constantly on the character selection screen. Ability: Moves 20% faster than any other runner by default, but his lane-switching is incredibly sensitive and twitchy.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Caffeine Fiend",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Canal Gator",
+    "category": "goodguy_faction",
+    "description": "Sleek small alligator mutant with algae-green scales and a patched sanitation collar.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Canal Gator",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Capacitor Crasher",
+    "category": "goodguy_faction",
+    "description": "heavy copper coils on fists. Ability: Slams fists into the road, releasing a blue electrical discharge that vaporizes chasing drone swarms.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Capacitor Crasher",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Catalytic Converter Burglar",
+    "category": "goodguy_faction",
+    "description": "nimble thief, battery-powered jigsaw. Ability: Receives a massive speed boost whenever he runs closely alongside large vehicle hazards like city buses.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Catalytic Converter Burglar",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Claw-Machine Android",
+    "category": "goodguy_faction",
+    "description": "mechanical torso with a dangling three-pronged prize crane claw. Ability: Drops random power-up capsules onto the track behind him whenever his primary ability bar fully charges.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Claw-Machine Android",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cold-Storage Unit",
+    "category": "goodguy_faction",
+    "description": "insulated industrial food delivery pack encasing back and torso. Ability: Completely immune to taking damage from explosive fire or hot napalm patches on the asphalt.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Cold-Storage Unit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Commuter Cyborg",
+    "category": "goodguy_faction",
+    "description": "torso is a rusty triple-bar subway turnstile. Ability: Activating his power spins his chassis, completely deflecting any incoming lateral side-impacts from adjacent lanes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Commuter Cyborg",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Concrete Badger",
+    "category": "goodguy_faction",
+    "description": "Stocky badger mutant with gray, stone-textured fur and heavy digging claws.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Concrete Badger",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Concrete Pigeon",
+    "category": "goodguy_faction",
+    "description": "stone-textured chest. Ability: Can drop heavy concrete debris from above onto active floor traps, crushing and neutralizing them.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Concrete Pigeon",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Copper Coil Cowboy",
+    "category": "goodguy_faction",
+    "description": "oil-filter cowboy hat, copper cable lasso. Ability: Snags distant items or power-ups from far ahead on the track and pulls them directly to him.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Copper Coil Cowboy",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Copper Kid",
+    "category": "goodguy_faction",
+    "description": "smallest goblin in the Sump. Ability: Can slide through broken chain-link fences to grab out-of-bounds gems without changing lanes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Copper Kid",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Copper-Grid Phantom",
+    "category": "goodguy_faction",
+    "description": "Translucent flickering digital ghost, wireframe-outlined body with a faint copper-wire glow.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Copper-Grid Phantom",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cotton-Candy Spinner",
+    "category": "goodguy_faction",
+    "description": "covered in sticky spun pink polymer webbing. Ability: Spits a sticky web blast forward to temporarily freeze spinning hazard gears or fans ahead on the track.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Cotton-Candy Spinner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Counter-Space Commando",
+    "category": "goodguy_faction",
+    "description": "Fast-talking cashier-goblin in a name-tag vest, energy-drink can holstered at his hip.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Counter-Space Commando",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Crosswalk Matrix",
+    "category": "goodguy_faction",
+    "description": "broken \"WALK / DON'T WALK\" pedestrian sign AI. Ability: Alternates states; when the sign displays neon green \"WALK,\" the runner gains temporary invincibility for 2 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Crosswalk Matrix",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cubicle Crusader",
+    "category": "goodguy_faction",
+    "description": "thick gray fabric partition wall strapped to his back. Ability: Completely blocks any rear-tracking missile attacks or boss salvos from dealing damage.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Cubicle Crusader",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cyber-Chupacabra",
+    "category": "goodguy_faction",
+    "description": "Hairless mutant stray with a hydraulic jaw and scrap-armor plating down its spine.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Cyber-Chupacabra",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Cyber-Mange Wolf",
+    "category": "goodguy_faction",
+    "description": "Lean, patchy-furred wolf mutant with a chrome jaw brace and glowing red eyes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Cyber-Mange Wolf",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Deep-Dish Daredevil",
+    "category": "goodguy_faction",
+    "description": "balancing an absurdly tall stack of nuclear pizza boxes. Ability: High stack increases his vertical jump height, but makes lane switching slightly slower.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Deep-Dish Daredevil",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Digital Fare-Box",
+    "category": "goodguy_faction",
+    "description": "rogue transit machine caked in graffiti. Ability: Can automatically expend 10 collected gems to pay a digital \"toll,\" instantly phasing through an otherwise unavoidable barrier.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Digital Fare-Box",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dispatcher Display",
+    "category": "goodguy_faction",
+    "description": "holographic delivery interface terminal on makeshift robotic wheel legs. Ability: Forces an incoming road hazard to instantly swap into an empty adjacent lane.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Dispatcher Display",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Drive-Thru Headset Rogue",
+    "category": "goodguy_faction",
+    "description": "cracked blinking drive-thru headset. Ability: Scrambles the attack patterns of automated bosses like ELIZA, delaying their telegraph phases by 2 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Drive-Thru Headset Rogue",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Drone Cyclist",
+    "category": "goodguy_faction",
+    "description": "delivery drone thrusters strapped to calves. Ability: Extends maximum jump airtime using makeshift mini-thrusters to float over triple-wide pothole gaps.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Drone Cyclist",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dumpster King Raccoon",
+    "category": "goodguy_faction",
+    "description": "loyal crew of normal city raccoons. Ability: Sends his raccoon minions into adjacent lanes to fetch gems while he stays safely in the center lane.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Dumpster King Raccoon",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dumpster Wheeler",
+    "category": "goodguy_faction",
+    "description": "dented metal dumpster lid as tower shield. Ability: Protected from top-down falling hazards like dropped AC units.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Dumpster Wheeler",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Dynamo Diver",
+    "category": "goodguy_faction",
+    "description": "copper-clad boots. Ability: When energized by a blue gem, slide distance is doubled as she rides a wave of raw electrical friction.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Dynamo Diver",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ergonomic Exile",
+    "category": "goodguy_faction",
+    "description": "rides a motorized highly unstable rolling office chair. Ability: Lateral lane-switching speed is 30% faster than standard runners, but his straight-line steering is slightly erratic.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Ergonomic Exile",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Error-404 Drone",
+    "category": "goodguy_faction",
+    "description": "defected city surveillance quadcopter, skims just off the ground. Ability: Because it hovers slightly, it completely ignores deep pothole hazards, passing right over them.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Error-404 Drone",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Espresso Bomber",
+    "category": "goodguy_faction",
+    "description": "hyper-caffeinated barista, stained apron. Ability: Throws cups of scalding nuclear-hot espresso that clear a short burning patch on the track ahead.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Espresso Bomber",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fare-Evader",
+    "category": "goodguy_faction",
+    "description": "nimble street kid, oversized sneakers, permanently crouched. Ability: Doubles his standard slide duration, allowing him to coast beneath multi-segmented low blockades effortlessly.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Fare-Evader",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fax Fugitive",
+    "category": "goodguy_faction",
+    "description": "defected 1980s fax machine frame. Ability: Shoots a stream of paper scrap up his lane to blind flying drones, forcing them to drop their payloads completely off-target.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Fax Fugitive",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ferris Scrapper",
+    "category": "goodguy_faction",
+    "description": "massive mutant, rusted iron Ferris wheel chassis strapped to his spine. Ability: Executes a massive downward stomp that fills an upcoming pothole with iron rebar debris, making it safe to cross.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Ferris Scrapper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fire-Escape Falcon",
+    "category": "goodguy_faction",
+    "description": "feathers growing along leather jacket sleeves. Ability: Can execute a low-gravity glide when jumping from elevated structures like bus roofs, extending airtime.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Fire-Escape Falcon",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Five-Star Drifter",
+    "category": "goodguy_faction",
+    "description": "digital rating display vest that updates in real time. Ability: Score multiplier continuously climbs the longer he stays running in a single lane without hitting a wall.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Five-Star Drifter",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Freezer-Burn Prep",
+    "category": "goodguy_faction",
+    "description": "frozen bubble wrap covering. Ability: Ice layers absorb 50% of the kinetic impact damage from crashes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Freezer-Burn Prep",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fry-Basket Bulwark",
+    "category": "goodguy_faction",
+    "description": "grease-stained steel deep-fry basket as shield. Ability: Holds the basket up to completely block one incoming frontal projectile or projectile salvo.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Fry-Basket Bulwark",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fry-Cook Phantom",
+    "category": "goodguy_faction",
+    "description": "Soot-pale line cook wreathed in faint grease-smoke, apron scorched at the edges.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Fry-Cook Phantom",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Funhouse Mirror",
+    "category": "goodguy_faction",
+    "description": "rubber-faced mutant, body stretches and distorts erratically. Ability: Compresses his physical hitbox horizontally, allowing him to pass through impossibly narrow lane gaps.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Funhouse Mirror",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Fuse-Box Bandit",
+    "category": "goodguy_faction",
+    "description": "flathead screwdriver. Ability: Can jam a copper wire into the pavement to temporarily disable any incoming mechanical traps or streetlights ahead.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Fuse-Box Bandit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Gem-Crush Demolisher",
+    "category": "goodguy_faction",
+    "description": "Stocky muscular goblin with reinforced knuckle-guards and a gem-studded jaw.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Gem-Crush Demolisher",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Gem-Cutter Rogue",
+    "category": "goodguy_faction",
+    "description": "agile goblin girl, dual laser-scalpels. Ability: Executing a perfect jump directly over a hurdle awards a temporary score multiplier bonus.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Gem-Cutter Rogue",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Gem-Glutton",
+    "category": "goodguy_faction",
+    "description": "Round-bellied goblin with a bulging cheek pouch, blue gem dust smeared around his mouth.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Gem-Glutton",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Geode Glutton",
+    "category": "goodguy_faction",
+    "description": "reinforced crystalline blue-gem jawline. Ability: Can smash through raw crystal nodes spawning on the track, converting them into massive instant gem payouts.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Geode Glutton",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Glitched Hologram DJ",
+    "category": "goodguy_faction",
+    "description": "Flickering translucent hologram of a DJ, static-glitched turntables built into his silhouette.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Glitched Hologram DJ",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Glitched Projector",
+    "category": "goodguy_faction",
+    "description": "tripod-legged android frame. Ability: Diverts incoming homing projectiles away from his current lane into an empty adjacent lane.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Glitched Projector",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Grease Courier",
+    "category": "goodguy_faction",
+    "description": "sloshing bucket of recycled restaurant fryer grease. Ability: Slides leave an incredibly slick path behind him, causing chasing street thugs or ground drones to spin out and crash.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Grease Courier",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Grease-Trap Blob",
+    "category": "goodguy_faction",
+    "description": "sentient organism made of living kitchen grease and dish soap. Ability: Compresses its gelatinous body to slide under incredibly low obstacles that standard runners can't clear.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Grease-Trap Blob",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Grease-Trap Sweeper",
+    "category": "goodguy_faction",
+    "description": "Heavyset kitchen worker in rubber boots, industrial mop slung over one shoulder.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Grease-Trap Sweeper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Grid-Glitcher",
+    "category": "goodguy_faction",
+    "description": "Lanky goblin wrapped in salvaged streetlight wiring, eyes flickering faint blue.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Grid-Glitcher",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Gutter Rat",
+    "category": "goodguy_faction",
+    "description": "Wiry rat mutant in a torn hoodie vest, whiskers twitching, quick and low to the ground.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Gutter Rat",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hacked ATM",
+    "category": "goodguy_faction",
+    "description": "boxy metal automated teller machine, hydraulic mesh legs. Ability: Spits out a constant stream of bonus coins down its current lane but has a massive hitbox making dodging tighter.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Hacked ATM",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hacked Parking Meter",
+    "category": "goodguy_faction",
+    "description": "Squat animate parking meter on stubby mechanical legs, coin slot for a mouth.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Hacked Parking Meter",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hair-Net Hulk",
+    "category": "goodguy_faction",
+    "description": "massive silent pot-washer. Ability: Can plow directly through standard cardboard obstacles without losing a single frame of running momentum.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Hair-Net Hulk",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hose Splicer",
+    "category": "goodguy_faction",
+    "description": "heavily pressurized industrial rubber hoses. Ability: Deploys an inflatable dummy runner into an adjacent lane to absorb a targeting drone attack.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Hose Splicer",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hubcap Discus-Thrower",
+    "category": "goodguy_faction",
+    "description": "vest made of license plates. Ability: Launches heavy rusty metal hubcaps down a single lane like a deadly frisbee to smash obstacles ahead.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Hubcap Discus-Thrower",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Hydrant Hacker",
+    "category": "goodguy_faction",
+    "description": "Wiry city worker in a soaked hi-vis vest, wrench in hand, hydrant-key necklace.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Hydrant Hacker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Inventory Clerk",
+    "category": "goodguy_faction",
+    "description": "Bored stockroom goblin with a barcode scanner strapped to his forearm, clipboard vest.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Inventory Clerk",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Junkyard Mutt",
+    "category": "goodguy_faction",
+    "description": "hydraulic cybernetic jaw. Ability: Physically snaps tracking micro-drones straight out of the air.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Junkyard Mutt",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Kiosk Hermit",
+    "category": "goodguy_faction",
+    "description": "stripped-down hollowed-out metal token booth on caster wheels. Ability: Features an incredibly high frontal shield capacity but has a wider hitbox making tight lane dodges harder.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Kiosk Hermit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Laundromat Fugitive",
+    "category": "goodguy_faction",
+    "description": "human, plastic laundry basket strapped to waist. Ability: Smashes plastic debris obstacles into clean laundry lint, granting a brief sprint boost.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Laundromat Fugitive",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Laundromat Roller",
+    "category": "goodguy_faction",
+    "description": "heavy commercial washing machine drum. Ability: Rolls the drum down his lane like a bowling ball to flatten barriers.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Laundromat Roller",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Mainframe Saboteur",
+    "category": "goodguy_faction",
+    "description": "stolen industrial degaussing magnet. Ability: Activating his power shorts out and disables all electronic tracking panels across all three lanes for 5 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Mainframe Saboteur",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Manhole Marauder",
+    "category": "goodguy_faction",
+    "description": "Grimy sewer-worker goblin in a rubber sanitation suit, manhole-hook slung on his back.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Manhole Marauder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Meter-Mimic",
+    "category": "goodguy_faction",
+    "description": "looks exactly like a standard iron street parking meter. Ability: Can stand completely still to blend into the background environment, letting a tracking missile lose its lock-on.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Meter-Mimic",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Midnight Stocker",
+    "category": "goodguy_faction",
+    "description": "heavy wooden shipping pallet. Ability: Drops the pallet directly into his lane behind him, creating a solid wall that blocks oncoming hazards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Midnight Stocker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Midway Overlord",
+    "category": "goodguy_faction",
+    "description": "glitched circus screen displaying neon targeting lines and carnival lights. Ability: Scrambles the targeting systems of active bosses, extending the time the player has to read their phase shifts.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Midway Overlord",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Milk-Crate Acrobat",
+    "category": "goodguy_faction",
+    "description": "Nimble teen balancing a stack of milk crates, fingerless gloves, sneakers worn thin.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Milk-Crate Acrobat",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Moped Marauder",
+    "category": "goodguy_faction",
+    "description": "clutching broken moped handlebars. Ability: Gains immense forward speed on straightaways, but lateral lane-shifting takes an extra frame to execute.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Moped Marauder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Motherboard Martyr",
+    "category": "goodguy_faction",
+    "description": "rogue circuit board in a fragile wire chassis. Ability: Can intentionally detonate its own electronic shield to trigger an EMP blast that completely wipes out all on-screen drone hazards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Motherboard Martyr",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Motherboard Mechanic",
+    "category": "goodguy_faction",
+    "description": "Small wiry robot with circuit-board plating and delicate soldering-iron fingers.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Motherboard Mechanic",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Night-Shift Security",
+    "category": "goodguy_faction",
+    "description": "Sleepy human guard in a rumpled uniform, heavy flashlight on his belt, half-lidded eyes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Night-Shift Security",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Over-Caffeinated Courier",
+    "category": "goodguy_faction",
+    "description": "sprinting on foot, carrying an oversized thermal delivery bag. Ability: Opening his thermal bag mid-air acts as a parachute, slowing down terminal-velocity drops from high platforms.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Over-Caffeinated Courier",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Overclocked Berserker",
+    "category": "goodguy_faction",
+    "description": "massive green Sump brute, eats whole gemstones. Ability: Goes into a temporary super-energy rage where he can plow straight through a civilian car obstacle, though it drains 50% of his ability bar.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Overclocked Berserker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Overtime Outlaw",
+    "category": "goodguy_faction",
+    "description": "burnt-out worker. Ability: Running speed increases exponentially the longer the run goes without hitting a single obstacle.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Overtime Outlaw",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Overworked Intern",
+    "category": "goodguy_faction",
+    "description": "leaking industrial-sized synthetic coffee cup. Ability: Gains a temporary speed boost whenever running directly alongside active danger zones like moving city buses.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Overworked Intern",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Payphone Phantom",
+    "category": "goodguy_faction",
+    "description": "old coin-operated city payphone booth with mechanical legs. Ability: Can drop a \"Quarter Token\" onto the track to buy an immediate temporary kinetic shield.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Payphone Phantom",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pigeon Commander",
+    "category": "goodguy_faction",
+    "description": "Stocky pigeon-human hybrid in a scavenged captain's cap, feathered epaulettes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Pigeon Commander",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pipe Piper",
+    "category": "goodguy_faction",
+    "description": "flute crafted from stolen city water main. Ability: Forces flying drone enemies to drop their payloads into empty adjacent lanes instead of his own.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Pipe Piper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pizza-Cutter Psycho",
+    "category": "goodguy_faction",
+    "description": "massive industrial circular pizza-cutting wheel. Ability: Swings his wheel down the center lane to instantly shred wooden barricades into splinters.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Pizza-Cutter Psycho",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Platform Sweeper",
+    "category": "goodguy_faction",
+    "description": "garbage-streaked janitorial unit, industrial steel-bristle broom. Ability: Sweeps ground obstacles like trash cans and traffic cones completely out of his current lane as he sprints.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Platform Sweeper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Pothole Lookout",
+    "category": "goodguy_faction",
+    "description": "Small, alert goblin in a hardhat two sizes too big, clipboard chained to his wrist.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Pothole Lookout",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Rabid Opossum",
+    "category": "goodguy_faction",
+    "description": "Wild-eyed opossum mutant, patchy fur, bared needle teeth, twitchy stance.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Rabid Opossum",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Radiator Vent-Head",
+    "category": "goodguy_faction",
+    "description": "cracked radiator block as chest plate. Ability: Releases an immense cloud of superheated steam that blinds flying drone enemies, causing them to drop their payload off-target.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Radiator Vent-Head",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Radioactive Raccoon",
+    "category": "goodguy_faction",
+    "description": "vibrant neon green aura. Ability: Automatically burns away any low-hanging wire or rope hazards he steps on.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Radioactive Raccoon",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Rebar Ripper",
+    "category": "goodguy_faction",
+    "description": "Broad-shouldered scrapper with rebar shards strapped across his back like a quiver.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Rebar Ripper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Receipt Shredder",
+    "category": "goodguy_faction",
+    "description": "cashier, razor-sharp thermal receipt paper. Ability: Flings rolls ahead to slice through the rotors of flying drone swarms.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Receipt Shredder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Red-Tape Renegade",
+    "category": "goodguy_faction",
+    "description": "wrapped tightly in glowing neon red corporate hazard tape. Ability: Passing directly next to spinning trap gears causes his tape to jam them, slowing their rotation speed.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Red-Tape Renegade",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ring-Toss Rogue",
+    "category": "goodguy_faction",
+    "description": "carnie kid who throws heavy steel loops with pinpoint accuracy. Ability: Clamps a steel loop onto an oncoming city bus side-mirror, converting it into a safe elevated platform to jump onto.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Ring-Toss Rogue",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Rocket-Collar Stray",
+    "category": "goodguy_faction",
+    "description": "bootleg rocket booster on its collar. Ability: Features an incredibly violent high-speed lunging lane change that leaves a small blast of smoke behind.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Rocket-Collar Stray",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Schedule Coordinator",
+    "category": "goodguy_faction",
+    "description": "rogue terminal display screen, brake-line legs. Ability: Glitches out the city matrix, forcing oncoming regular buses to stall and delay their lane changes by 2 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Schedule Coordinator",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Scrap-Yard Kingpin",
+    "category": "goodguy_faction",
+    "description": "Broad-shouldered boss-type in a patched flight jacket made of license plates.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Scrap-Yard Kingpin",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Scrap-Yard Siren",
+    "category": "goodguy_faction",
+    "description": "megaphone AI bolted to a rusty metal spine. Ability: Emits an audible sonic pulse that physically knocks over lightweight incoming street obstacles ahead.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Scrap-Yard Siren",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Scrapyard Crane-Op",
+    "category": "goodguy_faction",
+    "description": "powerful industrial magnetic glove. Ability: Automatically pulls all metallic shards and copper out of the pavement.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Scrapyard Crane-Op",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sewer Flusher",
+    "category": "goodguy_faction",
+    "description": "high-pressure city water hose. Ability: Automatically washes away sticky oil or acid puddles left on the track by bosses.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sewer Flusher",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sewer Pipe Lurker",
+    "category": "goodguy_faction",
+    "description": "Slender goblin coated in green-tinged grime, permanently crouched, glowing eyes in the dark.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sewer Pipe Lurker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sewer Rat Monarch",
+    "category": "goodguy_faction",
+    "description": "shredded dirty velvet curtain. Ability: Summons a temporary swarm of rats that acts as a meat-shield, absorbing exactly one kinetic impact.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sewer Rat Monarch",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Shoe-Burner",
+    "category": "goodguy_faction",
+    "description": "subway train brake shoes bolted to the soles of his work boots. Ability: Pulling back on the stick causes him to drastically slow his forward speed while sliding, letting fast cross-lane hazards pass safely ahead.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Shoe-Burner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Shredder Specialist",
+    "category": "goodguy_faction",
+    "description": "industrial paper-shredding blades for hands. Ability: Swings his shredder hands down his current lane to slice wooden barricades into harmless splinters.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Shredder Specialist",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sludge Gator",
+    "category": "goodguy_faction",
+    "description": "mini-alligator mutant, radioactive toxic waste. Ability: Runs effortlessly through chemical puddles or acid tracks without taking damage or losing speed.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sludge Gator",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sludge Turtle",
+    "category": "goodguy_faction",
+    "description": "Squat turtle mutant with a spiked, sludge-stained shell and stubby powerful legs.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sludge Turtle",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Smog Walker",
+    "category": "goodguy_faction",
+    "description": "massive rust-stained chemical rebreather. Ability: Completely immune to tear gas, smoke screens, and blinding visual hazards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Smog Walker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Soda-Can Sniper",
+    "category": "goodguy_faction",
+    "description": "pressurized carbonated soda cans. Ability: Drops cans behind him that explode into sticky traps when stepped on by enemies.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Soda-Can Sniper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Soda-Slinger",
+    "category": "goodguy_faction",
+    "description": "permanently sticky hands from syrup. Ability: Throws highly carbonated explosive plastic soda bottles behind him to slow down pursuing street thugs.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Soda-Slinger",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Spark-Gap Speedster",
+    "category": "goodguy_faction",
+    "description": "radiates blue static. Ability: Lane-switching animation is an instantaneous lightning-dash, allowing him to phase through obstacles traveling laterally between lanes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Spark-Gap Speedster",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Spark-Plug Punk",
+    "category": "goodguy_faction",
+    "description": "Scrappy teen with spark-plug piercings and a jacket studded with ceramic shards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Spark-Plug Punk",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Spark-Plug Sniper",
+    "category": "goodguy_faction",
+    "description": "cracked ceramic spark plugs. Ability: Short-circuits and freezes automated street cameras or automated drones for a brief duration.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Spark-Plug Sniper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Spray-Can Siren",
+    "category": "goodguy_faction",
+    "description": "dual pressurized neon spray gauntlets welded to wrists. Ability: Spray-paints a glowing neon arrow on the road that automatically flags which lane has the fewest upcoming hazards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Spray-Can Siren",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Static TV Face",
+    "category": "goodguy_faction",
+    "description": "cracked 1980s CRT television set for a head. Ability: Flashes a blinding screen of pure white noise and static to temporarily stun nearby tracking enemies.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Static TV Face",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Static Weaver",
+    "category": "goodguy_faction",
+    "description": "woven copper-wire cloak. Ability: When energized by a gem, creates a temporary static barrier that absorbs exactly one electrical or plasma hazard.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Static Weaver",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Stencil Saboteur",
+    "category": "goodguy_faction",
+    "description": "massive heavy cardboard street stencils. Ability: Drops a giant stencil directly over lane-blocking oil or slick slime hazards, turning them into high-traction pathways.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Stencil Saboteur",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Stereo Beetle",
+    "category": "goodguy_faction",
+    "description": "rhinoceros beetle, entire car stereo system riveted onto outer shell. Ability: Emits audio waves that scramble the lane-targeting tracking systems of oncoming city buses.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Stereo Beetle",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Strobe Phantom",
+    "category": "goodguy_faction",
+    "description": "rave mutant, unstable flickering light matrix body. Ability: Can briefly flash his body to pass directly through incoming energy barriers or laser beams unharmed.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Strobe Phantom",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Stub Shredder",
+    "category": "goodguy_faction",
+    "description": "mutated city rat, internal mechanical ticket shredder. Ability: Can sprint straight through any incoming cardboard box blockades, shredding them instantly for extra currency.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Stub Shredder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Subway Toad",
+    "category": "goodguy_faction",
+    "description": "neon-spotted amphibian, old train conductor's cap. Ability: Features a tongue-grab ability that pulls gems from left or right lanes into his current lane without needing to switch.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Subway Toad",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sulfur Sprinter",
+    "category": "goodguy_faction",
+    "description": "skunk hybrid mutant, neon yellow gas wake. Ability: The sonic shockwave of his dash physically pushes incoming side-hazards away from his lane.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sulfur Sprinter",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sump Miner",
+    "category": "goodguy_faction",
+    "description": "cracked headlamp, copper pickaxe. Ability: Can break solid concrete barricades in his lane with a well-timed strike.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sump Miner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sump Plumber",
+    "category": "goodguy_faction",
+    "description": "copper pipe as vaulting pole. Ability: Can jump over an obstacle and change lanes simultaneously mid-air.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sump Plumber",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sump Sapper",
+    "category": "goodguy_faction",
+    "description": "rusty trenching shovel, gem dust. Ability: Digs a quick trench in his lane to lower his profile, avoiding high hazards without needing a standard slide input.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sump Sapper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Sump Skater",
+    "category": "goodguy_faction",
+    "description": "stripped copper rod as grind-pole. Ability: Can slide along the guardrails between lanes, avoiding pothole hazards completely.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Sump Skater",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Synth Striker",
+    "category": "goodguy_faction",
+    "description": "defected entertainment unit, vintage 1980s synthesizer keyboard built into chest. Ability: Jump timing scales with the background music track; landing jumps perfectly on the beat awards bonus points.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Synth Striker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tag Outlaw",
+    "category": "goodguy_faction",
+    "description": "bootleg highly reflective neon safety armor covered in reflective tape. Ability: Automatically reflects incoming light-based or flash attacks straight back at tracking drone units.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Tag Outlaw",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tailpipe Turret",
+    "category": "goodguy_faction",
+    "description": "custom exhaust pipe rigged to backpack. Ability: Fires a sudden burst of backfiring engine flames down his lane to burn away trash and hazards.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Tailpipe Turret",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tape Tracker",
+    "category": "goodguy_faction",
+    "description": "trails miles of sticky automated store printout receipt paper. Ability: Entangles incoming ground-rolling hazards behind her, trapping them in a web of thermal paper.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Tape Tracker",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Terminal Roach",
+    "category": "goodguy_faction",
+    "description": "human-insect hybrid, thick chitin plating over his spine. Ability: Baseline running speed increases dynamically the lower his health bar drops.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Terminal Roach",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Thermal-Roll Stripper",
+    "category": "goodguy_faction",
+    "description": "retail cashier, sharp thermal receipt paper rolls. Ability: The paper rolls trip up small ground-based automated enemies, taking them out of play.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Thermal-Roll Stripper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Third-Rail Jumper",
+    "category": "goodguy_faction",
+    "description": "sparking high-voltage subway cables. Ability: Can rail-grind directly down the painted white lines between lanes for a temporary 2x scoring multiplier.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Third-Rail Jumper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Ticket-Eater Mech",
+    "category": "goodguy_faction",
+    "description": "ravenous boxy cabinet droid. Ability: Converts any special event items collected on the track directly into instant speed boosts.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Ticket-Eater Mech",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tilt-A-Whirl Nomad",
+    "category": "goodguy_faction",
+    "description": "encased inside a stripped mechanical spinning carnival car chassis. Ability: Initiates a high-speed spin that destroys incoming side-projectiles traveling between lanes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Tilt-A-Whirl Nomad",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tip-Jar Bandit",
+    "category": "goodguy_faction",
+    "description": "heavy plastic bucket of stolen loose change. Ability: Automatically draws in all loose coins and gems within a one-lane radius without needing to switch lanes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Tip-Jar Bandit",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Toxic Sweeper",
+    "category": "goodguy_faction",
+    "description": "heavy-duty steel push-broom. Ability: Sweeps debris or low obstacles out of his lane and into the adjacent lane to clear his path.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Toxic Sweeper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Track-Spanner",
+    "category": "goodguy_faction",
+    "description": "rusty iron railway ties welded onto forearms. Ability: Automatically bridges short broken pavement gaps in his current lane without needing a jump input.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Track-Spanner",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Traffic-Cone Knight",
+    "category": "goodguy_faction",
+    "description": "stack of durable orange traffic cones as shoulder armor. Ability: Cone armor automatically absorbs exactly one top-down falling hazard before breaking.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Traffic-Cone Knight",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Transformer Shaman",
+    "category": "goodguy_faction",
+    "description": "raw copper wire cloak. Ability: Activating her ability creates an electromagnetic field that pulls all gems from left and right lanes into her current lane for 4 seconds.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Transformer Shaman",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Tube Duelist",
+    "category": "goodguy_faction",
+    "description": "two glowing buzzing fluorescent neon light tubes. Ability: Swings his tubes upward to smash incoming airborne projectiles completely out of the sky.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Tube Duelist",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Unpaid Temp",
+    "category": "goodguy_faction",
+    "description": "oversized corporate polo shirt that drags on the ground. Ability: Gem values automatically double whenever his health bar drops to its final hit point.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Unpaid Temp",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The VHS Tape Castaway",
+    "category": "goodguy_faction",
+    "description": "torso fused with a blockbuster rental return drop-box, magnetic tape flowing from sleeves. Ability: If you make a mistake and hit a pothole or concrete barrier, his active power lets him \"rewind\" his position on the track by 1.5 seconds once per run.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The VHS Tape Castaway",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Vending Machine Vandal",
+    "category": "goodguy_faction",
+    "description": "Lean teen in a graffiti-tagged hoodie, crowbar tucked in his belt.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Vending Machine Vandal",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Vinyl Skater",
+    "category": "goodguy_faction",
+    "description": "custom sneakers fitted with actual spinning music vinyl records. Ability: Features incredibly smooth sliding mechanics with zero recovery frames, allowing for immediate back-to-back slides.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Vinyl Skater",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Volt-Vixen",
+    "category": "goodguy_faction",
+    "description": "Sleek goblin girl with a blue-streaked mohawk and copper-plated gauntlets that spark.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Volt-Vixen",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Walk-In Exile",
+    "category": "goodguy_faction",
+    "description": "massive coat made of frozen meat flaps. Ability: When sliding, leaves an icy glaze on the track that causes any traps behind him to malfunction.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Walk-In Exile",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Water-Cooler Bulwark",
+    "category": "goodguy_faction",
+    "description": "aquatic alien mutant, clear sloshing water-cooler jug torso. Ability: Can vent high-pressure water down his lane to instantly extinguish active napalm or fire hazards on the asphalt.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Water-Cooler Bulwark",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wheat-Paste Warrior",
+    "category": "goodguy_faction",
+    "description": "giant bucket of highly industrial quick-drying street poster glue. Ability: Applies glue over cracked crumbling pavement tiles ahead to prevent them from breaking when stepped on.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Wheat-Paste Warrior",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wiper-Blade Whipper",
+    "category": "goodguy_faction",
+    "description": "mechanical windshield wiper arms. Ability: Activates his wipers to clear away any grease, foam, or acid obstructions blocking his visual path.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Wiper-Blade Whipper",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wire-Biter",
+    "category": "goodguy_faction",
+    "description": "Frantic goblin with reinforced chrome teeth, patchwork jacket lined with stripped copper wire.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Wire-Biter",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wire-Splicer Senior",
+    "category": "goodguy_faction",
+    "description": "older cranky goblin. Ability: Can look upward to automatically pull down overhead hanging copper wires, turning them into a high-value gem trail.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Wire-Splicer Senior",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wire-Weaver Elder",
+    "category": "goodguy_faction",
+    "description": "ancient goblin lady, copper threading. Ability: Starts every single run with a permanent low-tier kinetic armor shield already equipped.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Wire-Weaver Elder",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "The Wired Sentinel",
+    "category": "goodguy_faction",
+    "description": "defected security bot. Ability: Shoots a short-range EMP blast to temporarily disable laser-wire security gates ahead.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Working\\The Wired Sentinel",
+    "folder_status": "new_working"
+  },
+  {
+    "name": "Arcade Token Kid",
+    "category": "goodguy_secondstring",
+    "description": "Has a reference image on file, no physical description written yet — describe from the ref image + name vibe.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Arcade Token Kid",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Ash",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl, large bat-like pink-purple ears, wild pink-purple hair, big amber eyes, olive-green skin. Wears a loose brown coat/robe, sandal-wrapped feet.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Ash",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Byte",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl, magenta-purple hair, big amber eyes, large pointed ears, olive-green skin, choker necklace. Wears a pink long-sleeve top, dark leggings, boots.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Byte",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Ember",
+    "category": "goodguy_secondstring",
+    "description": "Goblin girl, purple ponytail hair, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Ember",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref images download (29).jpeg and download (31).jpeg are a black bikini top + thong-cut bikini bottom on the adult-proportioned goblin figure. SEPARATE ISSUE: this folder also contains 1783110380895.png, which is a duplicate of VIBE's rear-view run-cycle sheet (already flagged in Vibe's own doc) -- looks like a misfile, not actually Ember's art. Ask John before treating it as her reference."
+  },
+  {
+    "name": "Iris",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl (older/gremlin-featured, wrinkled skin), purple-pink pigtails, big dark eyes, large pointed ears. Wears a black hoodie. (Ref photo is a Halloween shoot holding a jack-o-lantern -- treat as seasonal styling, not a locked outfit.)",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Iris",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Luna",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl, wild blue-purple hair, big amber eyes, large pointed ears, olive-green skin, cheerful expression. Wears a simple casual outfit (t-shirt and shorts) -- outfit invented from scratch, the only existing reference was fully unclothed.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Luna",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image download (86).jpeg shows her COMPLETELY UNCLOTHED (chibi proportions, but no outfit at all) -- this is worse than a bikini flag, do not use as a Gemini reference as-is. Needs an outfit designed from scratch (same face/hair/colors, add real clothing) before generating anything from her."
+  },
+  {
+    "name": "Onyx",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin child, pink-purple pigtails, big amber eyes, large pointed ears, olive-green skin. Wears a black hoodie/onesie. (Ref photo is a Halloween shoot holding a jack-o-lantern -- treat as seasonal styling, not a locked outfit.)",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Onyx",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Raven",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl, pink-purple twin pigtails, big amber eyes, large pointed ears, olive-green skin. Wears a black hoodie. (Ref photo is a Halloween shoot holding a jack-o-lantern -- treat as seasonal styling, not a locked outfit.)",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Raven",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Vega",
+    "category": "goodguy_secondstring",
+    "description": "Goblin girl, purple ponytail/pigtail hair, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Vega",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image download - 2026-06-24T012118.291.jpeg (and likely the other 3 in this folder, same shoot) is a black bikini top + thong-cut bikini bottom on the adult-proportioned goblin figure."
+  },
+  {
+    "name": "Wren",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl, teal-green tinted skin, dark hair, big amber eyes, large pointed ears. Wears a denim jacket over a dark top, dark shorts, lace-up boots.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Wren",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Zara",
+    "category": "goodguy_secondstring",
+    "description": "Chibi goblin girl, purple pigtails, big amber eyes, large pointed ears, olive-green skin. Wears a dark jacket/vest, denim shorts, lace-up boots.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Zara",
+    "folder_status": "existing"
+  },
+  {
+    "name": "pirate possum",
+    "category": "goodguy_secondstring",
+    "description": "Has a reference image on file, no physical description written yet — describe from the ref image + name vibe.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\pirate possum",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Cira",
+    "category": "playable",
+    "description": "Goblin girl, purple-pink wavy hair, yellow-green eyes, freckles, large pointed ears, olive-green skin, thin choker necklace. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Cira",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image download.png is a black bikini top + bikini bottom outfit on the adult-proportioned goblin figure."
+  },
+  {
+    "name": "Dr Hoodie (The Better Half)",
+    "category": "playable",
+    "description": "Inner Circle medic/healer. Wears her hoodie UNDER a doctor's coat, both stay on for the entire video. Tiny, 4'6\", Stew's wife.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Dr Hoodie (The Better Half)",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Echo",
+    "category": "playable",
+    "description": "Goblin/elf girl, purple twin-pigtail hair, blue eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Echo",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image download (3).png is a black bikini top + bikini bottom outfit on the adult-proportioned goblin figure."
+  },
+  {
+    "name": "Jinx",
+    "category": "playable",
+    "description": "Goblin girl, purple-pink hair in loose waves, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Jinx",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image download (4).png is a black bikini top + thong-cut bikini bottom, rear-focused pose, on the adult-proportioned goblin figure."
+  },
+  {
+    "name": "Kane",
+    "category": "playable",
+    "description": "Chibi goblin boy, pink-to-purple spiky hair, big amber eyes, large pointed ears, olive-green skin. Wears an open dark leather jacket with no shirt underneath, a chain necklace, a belt with pouches, dark cargo pants, boots. Tank perk candidate per audit notes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Kane",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Lumen",
+    "category": "playable",
+    "description": "Chibi goblin girl, wispy pink-purple hair, big amber eyes, large pointed ears, olive-green skin. Wears a loose rust/tan trench-style coat over a simple top, bare feet or sandals. John's favorite.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Lumen",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image 1782277380463.png is a black bikini/thong-cut swimwear outfit on the adult-proportioned goblin figure. ALSO NOTE: this folder has a file literally named \"Only for ref do not include due to nudity. accidental gen liked model cloned.jpeg\" -- John already flagged it himself, DO NOT use it as a Gemini reference at all."
+  },
+  {
+    "name": "Nova",
+    "category": "playable",
+    "description": "Chibi goblin girl, wild pink-blue-purple hair, big amber eyes, large orange-toned pointed ears, freckled olive-green skin. Wears a pink tank-style top/dress with a faded symbol print, layered necklaces, pink lace-up boots.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Nova",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Pixel",
+    "category": "playable",
+    "description": "Goblin girl, purple pigtails, freckles, large pointed ears, olive-green skin, athletic runner build. Established outfit wardrobe (City Vibes, Sporty, Adventurer, Winter, Festival, Space Suit) is fine as-is; only her \"Beach Day\" bikini panel needs a streetwear swap. Overclock perk candidate per audit notes.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Pixel",
+    "folder_status": "existing",
+    "wardrobe_flag": "The reference turnaround/outfit sheet is otherwise great (City Vibes, Sporty, Adventurer, Winter, Festival, Space Suit outfits all read fine) -- only the \"BEACH DAY\" outfit panel (bikini top + jean shorts) needs the swap."
+  },
+  {
+    "name": "Rix",
+    "category": "playable",
+    "description": "Chibi goblin boy. Wild spiky hair in a pink-purple-blue gradient, big round amber eyes, freckled olive-green skin, large pointed ears. Wears an open dark punk vest baring his midriff, a thin pendant necklace, a studded belt, ragged olive-drab cargo pants, and heavy black lace-up boots.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Rix",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Sable",
+    "category": "playable",
+    "description": "Goblin girl, purple-pink pigtails, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Sable",
+    "folder_status": "existing",
+    "wardrobe_flag": "Ref image download.png is a black bikini top + bikini bottom outfit on the adult-proportioned goblin figure."
+  },
+  {
+    "name": "Vibe",
+    "category": "playable",
+    "description": "Goblin girl, purple twin-pigtail hair, blue eyes, freckles, large pointed ears, olive-green skin, athletic build. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Vibe",
+    "folder_status": "existing",
+    "wardrobe_flag": "The rear-view run-cycle reference sheet (1783110380895.png) shows her in a dark thong-cut bikini bottom across all 12 frames -- this IS the working run-cycle reference, so the outfit swap has to survive re-doing the whole cycle, not just one image."
+  },
+  {
+    "name": "Zee",
+    "category": "playable",
+    "description": "STATUS: DONE, 27-frame run cycle in game. Goblin girl, purple mohawk/pigtails, leather jacket. Default starter, no perk (balanced).",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Zee",
+    "folder_status": "existing"
+  },
+  {
+    "name": "Zoe",
+    "category": "playable",
+    "description": "Chibi goblin girl. Wild pink-to-purple gradient hair, big amber eyes, large pointed ears, freckled olive-green skin. ALWAYS wears an oversized black hoodie with the hood up (non-negotiable, named after John's wife), bare feet. Gem-magnet perk.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Good Guys\\Zoe",
+    "folder_status": "existing"
+  },
+  {
+    "name": "M.H.H. – \"Midnight Havoc Hunter\" (Easter/Spring)",
+    "category": "boss",
+    "description": "Punk-rock enforcer with a neon-green pompadour and a studded leather vest with \"M.H.H.\" spray-painted in hot pink, riding a custom smoking hover-board. Cycle 1 Ranged: custom grenade launcher sprays blinding neon graffiti paint, obscuring the screen and slowing the player. Punk: violent hover-board spin-kick swinging a heavy chain-whip fist across the lanes. Salvo: launches tracking micro-drives that explode into EMP sparks; yellow neon sub-woofers on her hover-board spin.",
+    "notes": "",
+    "folder": "F:\\J Hayes\\AI\\NeonPossum\\assets\\sprites\\Enemies\\Working\\M.H.H. - Midnight Havoc Hunter (EasterSpring)",
+    "folder_status": "new_working"
+  }
+]

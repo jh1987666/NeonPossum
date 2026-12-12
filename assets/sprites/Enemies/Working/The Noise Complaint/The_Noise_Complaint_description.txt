@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Noise Complaint
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A sentient audio violation — a building that achieved consciousness specifically from absorbing decades of bass through its walls. It walks on cracked concrete foundation legs. Every step registers on seismographs. • Cycle 1 Ranged: Releases a floor-level bass wave that cracks the pavement across all three lanes, creating instant pothole hazards. • Punch: Sits down. Directly. With full structural mass. On the lane. • Salvo: Fires tracking subwoofer projectiles that explode into deafening concussive blasts; yellow decibel meter icons spin on its brick facade chest.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A sentient audio violation — a building that achieved consciousness specifically from absorbing decades of bass through its walls. It walks on cracked concrete foundation legs. Every step registers on seismographs
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Noise Complaint -- A sentient audio violation — a building that achieved consciousness specifically from absorbing decades of bass through its walls. It walks on cracked concrete foundation legs. Every step registers on seismographs. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

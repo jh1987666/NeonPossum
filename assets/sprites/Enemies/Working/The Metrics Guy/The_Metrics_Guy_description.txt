@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Metrics Guy
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A human middle-manager mutant whose body has been slowly replaced by live dashboard screens showing real-time KPIs. He is in physical pain because the numbers are bad. His hands are gone — replaced with laser pointers. • Cycle 1 Ranged: Fires laser pointers across all three lanes simultaneously in a rapid sweeping pattern, trying to highlight something on the road. • Punch: Drives both laser-pointer hands forward in a rapid jabbing motion, creating strobing burn points. • Salvo: Launches tracking "ACTION ITEM" highlight flags; yellow bar chart segments spin across his torso screens.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A human middle-manager mutant whose body has been slowly replaced by live dashboard screens showing real-time KPIs. He is in physical pain because the numbers are bad. His hands are gone — replaced with laser pointers
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Metrics Guy -- A human middle-manager mutant whose body has been slowly replaced by live dashboard screens showing real-time KPIs. He is in physical pain because the numbers are bad. His hands are gone — replaced with laser pointers. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

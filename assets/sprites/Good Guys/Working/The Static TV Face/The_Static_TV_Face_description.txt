@@ -1,0 +1,28 @@
+NEON POSSUM CHARACTER — The Static TV Face
+Category: goodguy_faction
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Shambling figure in a thrift-store suit with a cracked 1980s CRT television for a head, the screen rolling with endless white-noise static that occasionally almost forms a face. Antenna rabbit-ears sprout from the casing, the volume knob is cranked past max, and the glow lights his shoulders like a lantern. Ability: Flashes a blinding screen of pure white noise and static to temporarily stun nearby tracking enemies.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Shambling figure in a thrift-store suit with a cracked 1980s CRT television for a head, the screen rolling with endless white-noise static that occasionally almost forms a face. Antenna rabbit-ears sprout from the casing, the volume knob is cranked past max, and the glow lights his shoulders like a lantern
+
+READY-TO-PASTE GEMINI IMAGE PROMPT
+----------------------------------------------------------------------
+pg-13 stylized 3D mobile game character sheet, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: The Static TV Face -- Shambling figure in a thrift-store suit with a cracked 1980s CRT television for a head, the screen rolling with endless white-noise static that occasionally almost forms a face. Antenna rabbit-ears sprout from the casing, the volume knob is cranked past max, and the glow lights his shoulders like a lantern. FULL BODY visible head to toe including feet, facing directly toward the camera, FROM THE FRONT, centered on a plain dark gray studio background. No motion, no text, no logos, nothing else in the scene.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+Animate the character described below for a pg-13 stylized 3D mobile game cinematic, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: The Static TV Face -- Shambling figure in a thrift-store suit with a cracked 1980s CRT television for a head, the screen rolling with endless white-noise static that occasionally almost forms a face. Antenna rabbit-ears sprout from the casing, the volume knob is cranked past max, and the glow lights his shoulders like a lantern. FULL BODY visible head to toe including feet at all times, seen directly FROM BEHIND, centered on a plain dark gray studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: the character runs in place at a steady athletic jog for six seconds, then performs one big jump and lands back into the run, then drops into a low slide (or curls up and rolls forward like a ball) for a moment and pops back up to running.
+(Run a second still-image pass FROM THE FRONT, same background/rules, for the character-select card.) this is for a video game
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

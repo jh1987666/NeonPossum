@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — Master Shellshock
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Massive sewer-dwelling turtle mutant in a studded leather punk jacket with the sleeves torn off, wielding a dented water pipe like a war club. His scarred shell is spray-tagged with his own name, a mohawk of welded rebar crests his head, and his slow blink promises he has never once hurried.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Massive sewer-dwelling turtle mutant in a studded leather punk jacket with the sleeves torn off, wielding a dented water pipe like a war club. His scarred shell is spray-tagged with his own name, a mohawk of welded rebar crests his head, and his slow blink promises he has never once hurried
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: Master Shellshock -- Massive sewer-dwelling turtle mutant in a studded leather punk jacket with the sleeves torn off, wielding a dented water pipe like a war club. His scarred shell is spray-tagged with his own name, a mohawk of welded rebar crests his head, and his slow blink promises he has never once hurried. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it charges up with a glow, then unleashes its signature attack, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

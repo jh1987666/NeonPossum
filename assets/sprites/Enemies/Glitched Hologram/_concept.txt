@@ -1,0 +1,4 @@
+﻿ENEMY: Glitched Hologram (Enemy)
+VIBE: Rogue AI
+ATTACKS: Projection laser / digital fist / tracking code blocks
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

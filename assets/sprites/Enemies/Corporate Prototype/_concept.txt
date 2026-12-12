@@ -1,0 +1,4 @@
+﻿ENEMY: Corporate Prototype
+VIBE: Business suit android
+ATTACKS: Arc reactor laser / telescopic piston / micro-missiles
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

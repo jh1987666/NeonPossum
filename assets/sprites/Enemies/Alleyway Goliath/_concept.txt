@@ -1,0 +1,4 @@
+﻿ENEMY: Alleyway Goliath
+VIBE: Bouncer cyborg
+ATTACKS: Subwoofer sonic laser / haymaker / micro-missiles
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

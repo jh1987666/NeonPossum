@@ -1,0 +1,5 @@
+﻿CHARACTER: The Roller-Derby Rebel
+FACTION: Sump Goblins
+PERK: Speed boost for perfect lane-switches
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

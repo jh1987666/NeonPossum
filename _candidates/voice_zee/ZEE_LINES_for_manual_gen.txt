@@ -1,0 +1,21 @@
+ZEE VOICE LINES — manual generation checklist (ElevenLabs web app)
+Voice: Aerisita - Bubbly, Feminine and Outgoing (in your My Voices)
+Settings if offered: stability ~45%, style ~55%, speaker boost ON
+Save each download into THIS folder with the exact filename shown.
+
+[ ] zee_start_letsgo.mp3        ->  Let's go!
+[ ] zee_start_timetorun.mp3     ->  Time to run!
+[ ] zee_start_onyourleft.mp3    ->  On your left!
+[ ] zee_combo_nailedit.mp3      ->  Nailed it!
+[ ] zee_combo_comeon.mp3        ->  Come on!
+[ ] zee_combo_keepcoming.mp3    ->  Keep coming!
+[ ] zee_boss_ohhellno.mp3       ->  Oh hell no!
+[ ] zee_boss_really.mp3         ->  Really?!
+[ ] zee_death_ugh.mp3           ->  Ugh!
+[ ] zee_death_notagain.mp3      ->  Not again!
+[ ] zee_revive_onemoreshot.mp3  ->  One more shot!
+[ ] zee_revive_notdoneyet.mp3   ->  Not done yet!
+[ ] zee_powerup_yes.mp3         ->  YES!
+[ ] zee_powerup_magnetnice.mp3  ->  Magnet! Nice!
+
+When they're all here, tell Claude — wiring into game events is automated.

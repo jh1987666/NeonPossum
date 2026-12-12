@@ -1,0 +1,26 @@
+﻿CHARACTER: Alley-Cat Burglar
+FACTION: Feral Urban Wildlife
+PERK: Can wall-run to avoid potholes
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.
+
+
+
+
+The Alley Cat Siren (Animal Hybrid)
+•	Vibe: A fast, bipedal feline mutant wearing a tattered, neon pop-star outfit, ruling the city's dark alleyways.
+•	The Core & Lasers: A custom vocal amplifier harness built into her chest. It charges up to fire a devastating red sonic laser beam.
+•	The Punch: A lightning-fast cyber-claw strike that shreds a portion of mechanical characters' shields.
+•	The Salvo: Hurls glowing, tracking neon wool-bombs while yellow audio equalizers spin inside her chest amp.
+
+
+Physical Description: The Alley Cat Siren
+Body & Face: A bipedal, slightly stylized feline mutant with a sleek, athletic build tailored for high-speed sprinting. Matching the game's aesthetic, she has slightly exaggerated proportions—a slightly larger head with massive, expressive eyes featuring vertical slits, and prominent, highly mobile cat ears. Her fur is matted and textured, likely with neon dye accents at the tips.
+
+Attire: She wears a tattered, asymmetric pop-star outfit. The clothing features shredded, high-visibility neon fabrics—such as ripped hot-pink leggings, a torn mesh crop top, and studded belts—that contrast sharply against the gritty alleyway vibe.
+
+Chest Apparatus: A heavy-duty, custom vocal amplifier harness is strapped tightly across (or fused directly into) her torso. The focal point of the harness is a large, circular speaker-like core. The center screen displays vivid yellow audio equalizers that spin dynamically, shifting to an intense, glowing red hue when her sonic laser charges.
+
+Limbs & Hands: Her natural feline agility is augmented by a deadly cyber-claw on at least one hand. The cybernetic limb is constructed from sleek, dark metal with razor-sharp, glowing digits extending from the knuckles. She wears heavy-duty, worn-in combat boots optimized for pavement.
+
+Accessories: Strapped to her hip or a makeshift bandolier are her "wool-bombs"—spherical, highly stylized gadgets wrapped in glowing, neon-threaded wire that pulse with vibrant light.

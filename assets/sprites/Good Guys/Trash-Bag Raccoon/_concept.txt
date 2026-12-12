@@ -1,0 +1,5 @@
+﻿CHARACTER: Trash-Bag Raccoon
+FACTION: Feral Urban Wildlife
+PERK: Dash breaks through cardboard barriers
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

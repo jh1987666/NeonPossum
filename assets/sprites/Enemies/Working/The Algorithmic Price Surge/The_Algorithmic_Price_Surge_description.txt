@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Algorithmic Price Surge
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A sleek, predatory pricing AI that has decided this fight constitutes a high-demand event and has therefore multiplied all costs by seventeen. It charges for everything. Breathing in its lane costs gems. • Cycle 1 Ranged: A surge pricing field sweeps a lane — every gem collected inside costs 2 additional gems as a "convenience fee." • Punch: An invoice arm drives forward; contact costs gems in addition to health. • Salvo: Launches tracking peak-demand surcharge missiles; yellow price multiplier icons spin on its dynamic-pricing chest display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A sleek, predatory pricing AI that has decided this fight constitutes a high-demand event and has therefore multiplied all costs by seventeen. It charges for everything. Breathing in its lane costs gems
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Algorithmic Price Surge -- A sleek, predatory pricing AI that has decided this fight constitutes a high-demand event and has therefore multiplied all costs by seventeen. It charges for everything. Breathing in its lane costs gems. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

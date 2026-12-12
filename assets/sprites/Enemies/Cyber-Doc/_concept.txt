@@ -1,0 +1,4 @@
+﻿ENEMY: Cyber-Doc
+VIBE: Surgeon human
+ATTACKS: Defibrillator laser / scalpel strike / homing syringes
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

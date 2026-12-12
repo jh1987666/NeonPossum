@@ -1,0 +1,4 @@
+﻿ENEMY: Trash-Compactor
+VIBE: Rogue AI
+ATTACKS: Pressure-gauge laser / metal-plate hand / scrap blocks
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

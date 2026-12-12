@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Cable Carnage
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Rogue tech-installer human overrun by his own work — living fiber-optic cables coil around his limbs and burrow through his uniform, glowing data-pulses racing under their sheaths. Hacked satellite dishes sprout from his shoulders like fungus, his tool belt fused to his hips years ago, and his eyes flicker with someone else's signal.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Rogue tech-installer human overrun by his own work — living fiber-optic cables coil around his limbs and burrow through his uniform, glowing data-pulses racing under their sheaths. Hacked satellite dishes sprout from his shoulders like fungus, his tool belt fused to his hips years ago, and his eyes flicker with someone else's signal
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Cable Carnage -- Rogue tech-installer human overrun by his own work — living fiber-optic cables coil around his limbs and burrow through his uniform, glowing data-pulses racing under their sheaths. Hacked satellite dishes sprout from his shoulders like fungus, his tool belt fused to his hips years ago, and his eyes flicker with someone else's signal. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it charges up with a glow, then unleashes its signature attack, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

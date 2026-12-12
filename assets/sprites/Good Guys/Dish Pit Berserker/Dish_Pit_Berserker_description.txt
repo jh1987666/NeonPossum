@@ -1,0 +1,28 @@
+NEON POSSUM CHARACTER — Dish Pit Berserker
+Category: goodguy_conceptbacklog
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Wild-eyed dishwasher kid with spatula-grease warpaint striped across both cheeks, a dented pot lid strapped to one arm as a shield and a scrub brush raised like a war axe. His apron is knotted like a kilt, rubber gloves are pulled to his biceps, and the steam of the dish pit rises behind him like battle smoke.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Wild-eyed dishwasher kid with spatula-grease warpaint striped across both cheeks, a dented pot lid strapped to one arm as a shield and a scrub brush raised like a war axe. His apron is knotted like a kilt, rubber gloves are pulled to his biceps, and the steam of the dish pit rises behind him like battle smoke
+
+READY-TO-PASTE GEMINI IMAGE PROMPT
+----------------------------------------------------------------------
+pg-13 stylized 3D mobile game character sheet, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: Dish Pit Berserker -- Wild-eyed dishwasher kid with spatula-grease warpaint striped across both cheeks, a dented pot lid strapped to one arm as a shield and a scrub brush raised like a war axe. His apron is knotted like a kilt, rubber gloves are pulled to his biceps, and the steam of the dish pit rises behind him like battle smoke. FULL BODY visible head to toe including feet, facing directly toward the camera, FROM THE FRONT, centered on a plain dark gray studio background. No motion, no text, no logos, nothing else in the scene.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+Animate the character described below for a pg-13 stylized 3D mobile game cinematic, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: Dish Pit Berserker -- Wild-eyed dishwasher kid with spatula-grease warpaint striped across both cheeks, a dented pot lid strapped to one arm as a shield and a scrub brush raised like a war axe. His apron is knotted like a kilt, rubber gloves are pulled to his biceps, and the steam of the dish pit rises behind him like battle smoke. FULL BODY visible head to toe including feet at all times, seen directly FROM BEHIND, centered on a plain dark gray studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: the character runs in place at a steady athletic jog for six seconds, then performs one big jump and lands back into the run, then drops into a low slide (or curls up and rolls forward like a ball) for a moment and pops back up to running.
+(Run a second still-image pass FROM THE FRONT, same background/rules, for the character-select card.) this is for a video game
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: existing
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

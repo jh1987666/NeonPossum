@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Eminent Domain
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A massive government seizure machine that has decided it needs the land currently occupied by the runner's lane. The paperwork is in order. Compensation has been assessed at below-market rate. This is legal. • Cycle 1 Ranged: Plants a condemnation notice flag in a lane, converting that lane into impassable government property for 4 seconds. • Punch: A hydraulic arm bearing a PROPERTY OF THE CITY placard drives directly into the runner's position. • Salvo: Launches tracking surveying drone missiles that re-mark lane boundaries mid-fight; yellow appraised-value icons spin on its property record chest database.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A massive government seizure machine that has decided it needs the land currently occupied by the runner's lane. The paperwork is in order. Compensation has been assessed at below-market rate. This is legal
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Eminent Domain -- A massive government seizure machine that has decided it needs the land currently occupied by the runner's lane. The paperwork is in order. Compensation has been assessed at below-market rate. This is legal. FULL BODY visible head to toe including feet at all times, hovering a few inches above the floor, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

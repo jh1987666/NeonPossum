@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Dark Queen (Battletoads Nod)
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A tall, imperious, impossibly well-dressed female villain cyborg who does not fight you personally because she does not need to. The hazards are her doing it for her. She is bored. • Cycle 1 Ranged: Gestures lazily, causing a speeder-bike obstacle to appear at full velocity in whatever lane the runner is currently in. • Punch: On the one occasion she bothers, a single devastating kinetic heel-stomp that creates a shockwave. • Salvo: Directs tracking minion projectiles with hand gestures; yellow crown icons spin on her chest regalia display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A tall, imperious, impossibly well-dressed female villain cyborg who does not fight you personally because she does not need to. The hazards are her doing it for her. She is bored
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Dark Queen (Battletoads Nod) -- A tall, imperious, impossibly well-dressed female villain cyborg who does not fight you personally because she does not need to. The hazards are her doing it for her. She is bored. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

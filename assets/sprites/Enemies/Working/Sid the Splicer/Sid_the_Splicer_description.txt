@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — Sid the Splicer
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Manic street punk with a soldering iron behind each ear and a liberty-spike hairdo threaded with resistors, his studded jacket alive with half-spliced gadgets that beep out of sync. Wire spools hang from his belt like scalps, one lens of his goggles is a magnifier, and his grin twitches at the sight of anything with a circuit.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Manic street punk with a soldering iron behind each ear and a liberty-spike hairdo threaded with resistors, his studded jacket alive with half-spliced gadgets that beep out of sync. Wire spools hang from his belt like scalps, one lens of his goggles is a magnifier, and his grin twitches at the sight of anything with a circuit
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: Sid the Splicer -- Manic street punk with a soldering iron behind each ear and a liberty-spike hairdo threaded with resistors, his studded jacket alive with half-spliced gadgets that beep out of sync. Wire spools hang from his belt like scalps, one lens of his goggles is a magnifier, and his grin twitches at the sight of anything with a circuit. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it charges up with a glow, then unleashes its signature attack, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

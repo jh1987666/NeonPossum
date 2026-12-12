@@ -1,0 +1,5 @@
+﻿CHARACTER: Ember
+FACTION: The Neon Crew (Core Roster goblin-girl)
+PERK: Briefly reveals upcoming hazards (placeholder - confirm)
+ORIGIN: was 9 9 9 Unnamed\Character 20 reference art
+VIEW back-view gameplay; front/side for menu. NEEDS run/jump/slide/death + pill-bug roll.

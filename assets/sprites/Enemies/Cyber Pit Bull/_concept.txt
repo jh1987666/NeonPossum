@@ -1,0 +1,4 @@
+﻿ENEMY: Cyber Pit Bull
+VIBE: Animal hybrid
+ATTACKS: Shock-collar laser / metal hook / tracking spikes
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

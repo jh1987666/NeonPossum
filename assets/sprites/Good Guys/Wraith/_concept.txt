@@ -1,0 +1,5 @@
+﻿CHARACTER: Wraith
+FACTION: Defected AIs
+PERK: Phases through projectiles
+NOTE: renamed from Glitched Hologram (Hero) to de-dupe vs the enemy rogue-AI.
+VIEW: back-view gameplay; front/side for menu. NEEDS: run/jump/slide/death + pill-bug roll.

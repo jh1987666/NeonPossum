@@ -1,0 +1,4 @@
+﻿ENEMY: Riot Enforcer
+VIBE: Cybernetic officer
+ATTACKS: Badge laser / riot-baton fist / grenade launcher
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

@@ -1,0 +1,34 @@
+NEON POSSUM CHARACTER — Sable
+Category: playable
+======================================================================
+
+>>> WARDROBE FLAG (scanned 2026-07-13) <<<
+----------------------------------------------------------------------
+Ref image download.png is a black bikini top + bikini bottom outfit on the adult-proportioned goblin figure.
+When generating this character in Gemini, swap the outfit for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) per John's rule -- keep hair/face/colors/proportions identical, just change the outfit.
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Goblin girl, purple-pink pigtails, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference).
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Goblin girl, purple-pink pigtails, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference)
+
+READY-TO-PASTE GEMINI IMAGE PROMPT
+----------------------------------------------------------------------
+pg-13 stylized 3D mobile game character sheet, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: Sable -- Goblin girl, purple-pink pigtails, purple eyes, freckles, large pointed ears, olive-green skin. Wears sporty cyberpunk streetwear -- a cropped jacket, athletic shorts or leggings, and high-top sneakers (outfit invented to replace a flagged reference). FULL BODY visible head to toe including feet, facing directly toward the camera, FROM THE FRONT, centered on a plain dark gray studio background. No motion, no text, no logos, nothing else in the scene.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+Animate the character in the image for a pg-13 stylized 3D mobile game cinematic, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: Sable-- Goblin girl, FULL BODY visible head to toe including feet at all times, seen directly FROM BEHIND, centered on a plain dark gray studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: the character runs in place at a steady athletic jog for six seconds, then performs one big jump and lands back into the run, then drops into a low slide (or curls up and rolls forward like a ball) for a moment and pops back up to running.
+(Run a second still-image pass FROM THE FRONT, same background/rules, for the character-select card.) this is for a video game
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: existing
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

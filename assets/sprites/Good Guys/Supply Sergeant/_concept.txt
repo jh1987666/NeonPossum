@@ -1,0 +1,5 @@
+﻿CHARACTER: Supply Sergeant
+FACTION: 101st Veterans
+PERK: Starts each run with a high-tier power-up
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

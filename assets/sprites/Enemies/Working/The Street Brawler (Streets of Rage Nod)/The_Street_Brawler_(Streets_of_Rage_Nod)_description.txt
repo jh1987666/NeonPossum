@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Street Brawler (Streets of Rage Nod)
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A classic, enormous human enforcer in a leather jacket and steel-toe boots. No cybernetics. No special weapons. Just decades of street fighting experience and a complete absence of quit. He has been beating people up on this block since before the neon was installed. • Cycle 1 Ranged: Hurls a trash can lid — the classic — with perfect accuracy down the center lane. • Punch: A textbook combo: jab, jab, heavy cross, each slightly wider than the last, pushing the runner back one lane per hit. • Salvo: Grabs a nearby environmental object (barrel, fire hydrant, another enemy) and launches it as a tracking projectile; yellow combo counter icons spin on his knuckle-plate chest.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A classic, enormous human enforcer in a leather jacket and steel-toe boots. No cybernetics. No special weapons. Just decades of street fighting experience and a complete absence of quit. He has been beating people up on this block since before the neon was installed
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Street Brawler (Streets of Rage Nod) -- A classic, enormous human enforcer in a leather jacket and steel-toe boots. No cybernetics. No special weapons. Just decades of street fighting experience and a complete absence of quit. He has been beating people up on this block since before the neon was installed. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

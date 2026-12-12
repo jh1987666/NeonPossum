@@ -1,0 +1,5 @@
+﻿CHARACTER: Ash
+FACTION: The Neon Crew (Core Roster goblin-girl)
+PERK: Survives one extra hit while in ball form (placeholder - confirm)
+ORIGIN: was 9 9 9 Unnamed\Character 5 reference art
+VIEW back-view gameplay; front/side for menu. NEEDS run/jump/slide/death + pill-bug roll.

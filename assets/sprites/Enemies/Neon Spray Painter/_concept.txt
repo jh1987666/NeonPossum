@@ -1,0 +1,4 @@
+﻿ENEMY: Neon Spray Painter
+VIBE: Anarchist human
+ATTACKS: Chemical laser / paint-roller hammer / tracking canisters
+NEEDS: jumbotron portrait.png (min) + per-attack sprites. Laser/punch/salvo per ENEMIES_AND_CHARACTERS.md.

@@ -1,0 +1,28 @@
+NEON POSSUM CHARACTER — The Battery-Drainer
+Category: goodguy_faction
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+Unsettling underworld leech mutant with a segmented rubbery body, pale translucent skin showing faint blue current pulsing beneath, and a circular mouth ringed with electrical terminal-clip teeth. Cable-sucker pads line his palms, and his eyes glow brighter the more charge he's stolen. Ability: Passing close to mechanical barriers saps their energy, instantly recharging 20% of his active ability bar.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+Unsettling underworld leech mutant with a segmented rubbery body, pale translucent skin showing faint blue current pulsing beneath, and a circular mouth ringed with electrical terminal-clip teeth. Cable-sucker pads line his palms, and his eyes glow brighter the more charge he's stolen
+
+READY-TO-PASTE GEMINI IMAGE PROMPT
+----------------------------------------------------------------------
+pg-13 stylized 3D mobile game character sheet, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: The Battery-Drainer -- Unsettling underworld leech mutant with a segmented rubbery body, pale translucent skin showing faint blue current pulsing beneath, and a circular mouth ringed with electrical terminal-clip teeth. Cable-sucker pads line his palms, and his eyes glow brighter the more charge he's stolen. FULL BODY visible head to toe including feet, facing directly toward the camera, FROM THE FRONT, centered on a plain dark gray studio background. No motion, no text, no logos, nothing else in the scene.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+Animate the character described below for a pg-13 stylized 3D mobile game cinematic, Digital Sculpting Look, Modern AI / Game Art Aesthetic, Stylized / Semi-Realistic 3D: The Battery-Drainer -- Unsettling underworld leech mutant with a segmented rubbery body, pale translucent skin showing faint blue current pulsing beneath, and a circular mouth ringed with electrical terminal-clip teeth. Cable-sucker pads line his palms, and his eyes glow brighter the more charge he's stolen. FULL BODY visible head to toe including feet at all times, seen directly FROM BEHIND, centered on a plain dark gray studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: the character runs in place at a steady athletic jog for six seconds, then performs one big jump and lands back into the run, then drops into a low slide (or curls up and rolls forward like a ball) for a moment and pops back up to running.
+(Run a second still-image pass FROM THE FRONT, same background/rules, for the character-select card.) this is for a video game
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

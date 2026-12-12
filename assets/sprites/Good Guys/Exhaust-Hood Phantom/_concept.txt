@@ -1,0 +1,5 @@
+﻿CHARACTER: Exhaust-Hood Phantom
+FACTION: 101st Veterans
+PERK: Smoke Screen - breaks missile lock-on during salvos
+VIEW: back-view gameplay sprites; front/side for boss-intro/menu
+NEEDS: run cycle, jump, slide, death (face+butt), pill-bug roll. Drop Gemini sheet here.

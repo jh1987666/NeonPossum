@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — The Parking Validation
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A deranged parking authority machine that has developed an obsession with legitimacy. Everything requires validation. Nothing is valid. It is the most powerful administrative entity in the city because the city runs on parking revenue. • Cycle 1 Ranged: Fires a "NOT VALIDATED" beam that marks the runner's current lane as unauthorized, causing it to close for 3 seconds. • Punch: Slaps a boot onto the runner using a modified tire-clamp arm. • Salvo: Launches tracking validation-stamp missiles; yellow "VALIDATED" → "EXPIRED" flip icons spin on its ticketing-chest unit.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A deranged parking authority machine that has developed an obsession with legitimacy. Everything requires validation. Nothing is valid. It is the most powerful administrative entity in the city because the city runs on parking revenue
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: The Parking Validation -- A deranged parking authority machine that has developed an obsession with legitimacy. Everything requires validation. Nothing is valid. It is the most powerful administrative entity in the city because the city runs on parking revenue. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then its eyes and core flare bright, then it fires a beam of energy forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.

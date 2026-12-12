@@ -1,0 +1,25 @@
+NEON POSSUM CHARACTER — Snake (Escape from New York Nod)
+Category: boss
+======================================================================
+
+PHYSICAL DESCRIPTION (full, incl. lore/abilities for reference)
+----------------------------------------------------------------------
+A massive, growling male cyborg in a black eyepatch and leather duster who has zero interest in being here and less in what anyone wants from him. He is doing this exactly one time at exactly his own pace. • Cycle 1 Ranged: Fires a single, devastatingly accurate shot from a modified heavy weapon directly down the runner's lane with zero telegraph — it's telegraphed by his attitude, if you're paying attention. • Punch: A boot to the chest that sends the runner back exactly one lane. He doesn't follow up. He's done. • Salvo: Launches grappling hook missiles with mechanical precision; yellow "I DON'T CARE" expression icons spin on his chest patch display.
+
+VISUAL-ONLY (this is what actually goes into the Gemini prompt below --
+ability/mechanic text is deliberately excluded so Gemini draws ONLY the
+character, isolated, nothing else in frame)
+----------------------------------------------------------------------
+A massive, growling male cyborg in a black eyepatch and leather duster who has zero interest in being here and less in what anyone wants from him. He is doing this exactly one time at exactly his own pace
+
+GEMINI SAFETY RULES (bake into every generation): open with "family-friendly stylized 3D mobile game"; describe ARMOR, OUTFITS, HAIR, GEAR only, never bodies; if an outfit reads as swimwear/underwear, swap it for sporty cyberpunk streetwear (cropped jacket, athletic shorts or leggings, high-top sneakers) and keep everything else about the character identical -- edgy/teen-appropriate is fine, skin-focus is not; FULL BODY head to toe including feet at all times; if refused anyway, add "toy action-figure style" and resubmit.
+
+READY-TO-PASTE GEMINI PROMPT
+----------------------------------------------------------------------
+A stylized 3D animated cinematic of a boss character for a family-friendly mobile video game: Snake (Escape from New York Nod) -- A massive, growling male cyborg in a black eyepatch and leather duster who has zero interest in being here and less in what anyone wants from him. He is doing this exactly one time at exactly his own pace. FULL BODY visible head to toe including feet at all times, standing, centered on a plain black studio background. Static camera, no text, no logos, nothing else in the scene. Over 10 seconds: it holds still with calm menace, then it winds up, then delivers one heavy signature strike forward, then returns to a calm resting pose.
+
+STATUS
+----------------------------------------------------------------------
+Folder status at generation time: new_working
+Save the result into THIS folder as <name>_run.mp4 (video) or <name>_canon.png (image).
+Tell Claude when art lands -- ingestion is automated.
